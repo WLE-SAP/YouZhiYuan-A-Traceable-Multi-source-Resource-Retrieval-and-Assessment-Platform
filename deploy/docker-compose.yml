@@ -1,0 +1,19 @@
+# 项目名固定成 ASCII。不写这行时 compose 会拿当前目录名（deploy）当项目名，
+# 于是看不到已有的 youzhiyuan-* 容器，还会另起一套 deploy-* 同端口冲突。
+name: youzhiyuan
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_PASSWORD: devpass
+      POSTGRES_DB: youzhiyuan
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./data/pg:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"

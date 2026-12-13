@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# 环境变量与运行数据（数据库文件不进仓库）
+.env
+.env.local
+deploy/data/
+*.log
