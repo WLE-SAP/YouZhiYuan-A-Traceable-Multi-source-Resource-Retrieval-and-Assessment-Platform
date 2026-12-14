@@ -5,6 +5,7 @@
 - 时间：2026 年 11 月 — 2027 年 4 月，共 6 个阶段
 - 人手：2 人（刘佳东 + 队员）
 - 环境：Linux 优先（以 Ubuntu 22.04/24.04 LTS 为准，Debian 12 也能用），命令一律按 bash 写；Windows 请用 WSL2，macOS 基本通用，差异处会标注
+- 日常开关：每天开工/收工做什么，看 [DAILY.md](./DAILY.md)（一页纸，两分钟看完）
 
 **目录**
 
@@ -140,6 +141,7 @@ code --version           # 期望 1.9x 或更高
 - VS Code 一直显示「正在创建环境 / Creating environment」不动 — 它在等 pip 从 pypi.org 下包（国内常见），不是真死机。`Esc` 取消 → `Ctrl+Shift+P` → `Developer: Reload Window` → 按 Step 0.2 在终端手动 `python3.12 -m venv .venv` → 回来 `Python: Select Interpreter` 选现成的。
 - `docker compose ps` 空表，或报 `project name must not be empty` — 项目名没固定，compose 用了目录名：中文目录直接报错，`deploy/` 这种英文目录则悄悄变成 `deploy`（于是看不到已有容器、再 up 还会撞端口）。在 compose 顶部写 `name: youzhiyuan`（Step 0.3 已带），或 `export COMPOSE_PROJECT_NAME=youzhiyuan`。
 - 中文路径本身不碍事，但两件事要记住：git 默认把中文文件名显示成 `\346\226\207` 这种转义，`git config --global core.quotepath false` 就正常了；另外 **venv 里写死了绝对路径**（`bin/pip` 的 shebang、`pyvenv.cfg`），所以**改目录名之后 venv 必须重建**，不能只 `mv`。
+- `ImportError: cannot import name 'DeclarativeBase' from 'sqlalchemy.orm'`，或 `alembic --version` 显示 1.7.x — 说明你在**系统 Python** 里跑命令了（apt 的 sqlalchemy 1.4 + alembic 1.7），不是 `.venv` 里那套（sqlalchemy 2.1 + alembic 1.20）。`source .venv/bin/activate` 之后 `which alembic` 必须指向 `backend/.venv/bin/alembic`。同理适用于 `uvicorn`、`pytest`、`pip`。
 
 ---
 
@@ -361,6 +363,24 @@ docker compose ps
 > Linux 提示：`./data/pg` 是绑定挂载，容器里的 postgres 用户（uid 999）需要有写权限。若第一次启动就报 `Permission denied`（多见于启用了 SELinux 的 Fedora/RHEL，或该目录由 root 创建），把这一行改成 `- ./data/pg:/var/lib/postgresql/data:Z`；也可以改用 Docker 命名卷 `- pgdata:/var/lib/postgresql/data`，再在文件末尾补一段 `volumes: { pgdata: }`。
 >
 > 项目名为什么必须写死：`docker compose` 默认拿**当前目录名**当项目名。在 `deploy/` 里执行、又不写 `name:` 时，项目名会悄悄变成 `deploy`——`docker compose ps` 是空表（看不到 `youzhiyuan-*` 容器），再 `up` 一次还会另起一套 `deploy-*` 抢 5432/6379。目录名换成中文时则直接报 `project name must not be empty`。所以 `name: youzhiyuan` 这行别删，改名字时保持全小写 ASCII。
+>
+> `restart: unless-stopped` 这里**故意没写**：容器不会开机自启，什么时候干活什么时候开，笔记本不白占 1G 内存。代价是重启电脑后要手动起。
+
+**每天开工 / 收工**（记住这三条就够）：
+
+```bash
+cd ~/文档/docs/邮知源/deploy
+
+docker compose up -d       # 开工：起 db + redis（已在跑则什么都不做）
+docker compose ps          # 看一眼：两个都要 Up；显示 Exited 就是没开
+docker compose logs -f db  # 排查用，Ctrl+C 退出
+
+docker compose stop        # 收工：停容器、保留数据和容器，下次 up -d 几秒起来
+docker compose down        # 删容器（数据仍在 ./data/pg），换配置后想彻底重来用它
+docker compose down -v     # 连数据卷一起删，慎用
+```
+
+> 判断"要不要先启动"：跑任何连数据库的命令（alembic、uvicorn、采集脚本）之前，先 `docker compose ps`；看到 `Up` 才能连上，否则报 `connection refused`。
 
 **做完看到**：`docker compose ps` 里两个服务都是 `running`。
 
@@ -406,8 +426,14 @@ class ResourceItem(BaseModel):
 
 ### Step 0.5 建数据库表
 
+先记住一件事：Step 0.4 的 `ResourceItem` 是 **Pydantic**（管校验和接口），alembic 需要的是 **SQLAlchemy 表类**（管落库）。**两份定义、字段一一对应**，改一边记得同步另一边。
+
+**① 初始化 alembic**（**先激活 venv**，否则跑的是系统 `/usr/bin/alembic`，版本老得连 `DeclarativeBase` 都没有）：
+
 ```bash
 cd backend
+source .venv/bin/activate
+which alembic          # 必须输出 .../backend/.venv/bin/alembic；输出 /usr/bin/alembic 就是没激活
 alembic init migrations
 ```
 
@@ -417,16 +443,72 @@ alembic init migrations
 postgresql+psycopg://postgres:devpass@localhost:5432/youzhiyuan
 ```
 
-在 `migrations/env.py` 里把 `target_metadata` 指向你的表定义（用 SQLAlchemy 写一个 `Resource` 表类，字段照 Step 0.4 抄一遍）。
+**② 写表类**：新建 `backend/app/models/tables.py`（字段照 Step 0.4 抄）：
 
-然后：
+```python
+from datetime import date, datetime
+
+from sqlalchemy import (Boolean, Date, DateTime, MetaData, String, Text,
+                        UniqueConstraint, func)
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+
+
+class Base(DeclarativeBase):
+    metadata = MetaData(naming_convention={
+        "ix": "ix_%(column_0_label)s",
+        "uq": "uq_%(table_name)s_%(column_0_name)s",
+        "pk": "pk_%(table_name)s",
+    })
+
+
+class Resource(Base):
+    __tablename__ = "resources"
+    __table_args__ = (
+        # 同一源内 source_id 唯一，阶段 0.7 入库时据此 on conflict do nothing
+        UniqueConstraint("source", "source_id", name="uq_resources_source_source_id"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    source: Mapped[str] = mapped_column(String(64), index=True)
+    source_id: Mapped[str] = mapped_column(String(256))
+    title: Mapped[str] = mapped_column(Text)
+    url: Mapped[str] = mapped_column(Text)
+    kind: Mapped[str] = mapped_column(String(16), index=True)
+    published_at: Mapped[date | None] = mapped_column(Date, nullable=True, index=True)
+    updated_at: Mapped[date | None] = mapped_column(Date, nullable=True)
+    need_login: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false")
+    has_fulltext: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false")
+    summary: Mapped[str] = mapped_column(Text, default="", server_default="")
+    lang: Mapped[str | None] = mapped_column(String(16), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+```
+
+**③ 让 alembic 认识它**：改 `migrations/env.py` 两行——开头导入 `Base`，把 `target_metadata` 指过去：
+
+```python
+from app.models.tables import Base      # ← 加在 import 区
+
+target_metadata = Base.metadata         # ← 原来是 None，必须改
+```
+
+> **这一步不做会怎样**：`alembic revision --autogenerate` 会报
+> `Can't proceed with --autogenerate option; environment script ... does not provide a MetaData object`。
+> 报这个错说明 `target_metadata` 还是 `None`，或者它的 `Base` 里根本没加载到表类。
+
+**④ 生成并执行迁移**：
 
 ```bash
 alembic revision --autogenerate -m "init resource table"
 alembic upgrade head
 ```
 
-**做完看到**：`alembic upgrade head` 输出 `Running upgrade -> xxxx, init resource table`，没有报错。
+**做完看到**：
+
+```
+INFO  [alembic.autogenerate.compare.tables] Detected added table 'resources'
+Generating .../migrations/versions/xxxx_init_resource_table.py ... done
+INFO  [alembic.runtime.migration] Running upgrade  -> xxxx, init resource table
+```
 
 **验证表建上了**：
 
@@ -436,27 +518,37 @@ docker compose -f ../deploy/docker-compose.yml exec db psql -U postgres -d youzh
 
 能看到 `resources` 表就对了。
 
+> **报 `connection refused` 怎么办**：先 `docker compose -f ../deploy/docker-compose.yml ps`。本项目容器**不会开机自启**，关机/重启后必须手动 `docker compose -f ../deploy/docker-compose.yml up -d` 再跑 alembic。数据在 `deploy/data/pg` 里，重启不丢。
+
 ### Step 0.6 接第一个源（OpenAlex）
 
 在 `backend/app/adapters/` 下新建 `openalex.py`：
 
 ```python
+import os
+
 import httpx
+
 from app.models.resource import ResourceItem, ResourceKind
 
 BASE = "https://api.openalex.org/works"
 
+MAILTO = os.getenv("OPENALEX_MAILTO", "")      # 带上邮箱走"礼貌池"，限流更宽松（可选）
+API_KEY = os.getenv("OPENALEX_API_KEY", "")    # 免费 key，能绕开匿名搜索限流（可选但推荐）
+
+
+def _build_params(query: str, limit: int) -> dict:
+    params = {"search": query, "per-page": limit}
+    if MAILTO:
+        params["mailto"] = MAILTO
+    if API_KEY:
+        params["api_key"] = API_KEY
+    return params
+
 
 async def fetch(query: str, limit: int = 25) -> list[ResourceItem]:
     async with httpx.AsyncClient(timeout=20) as client:
-        resp = await client.get(
-            BASE,
-            params={
-                "search": query,
-                "per-page": limit,
-                "mailto": "你的邮箱@bupt.edu.cn",   # 写上邮箱走"礼貌池"，更稳定
-            },
-        )
+        resp = await client.get(BASE, params=_build_params(query, limit))
         resp.raise_for_status()
         data = resp.json()
 
@@ -480,16 +572,57 @@ async def fetch(query: str, limit: int = 25) -> list[ResourceItem]:
     return items
 ```
 
-写个小脚本跑一下，确认能拿到数据：
+邮箱和 key 都从环境变量读，别写死在代码里（要进 git）。用的时候：
+
+```bash
+export OPENALEX_MAILTO="你的邮箱@bupt.edu.cn"     # 可选
+export OPENALEX_API_KEY="xxxxx"                   # 可选，申请地址 https://openalex.org/rest-api
+```
+
+写个小脚本验证能拿到数据。**脚本必须放在 `backend/` 下面**（比如 `backend/scripts/check_openalex.py`），因为 `app` 这个包在 `backend/` 里：
 
 ```python
 import asyncio
+import sys
+from pathlib import Path
+
+# 把 backend/ 加进 sys.path，从哪个目录运行都能 import app.*
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from app.adapters.openalex import fetch
 
 print(len(asyncio.run(fetch("information retrieval"))))
 ```
 
-**做完看到**：打印出 25 左右。如果是 0，先看返回的 JSON 结构是不是变了。
+```bash
+cd backend
+source .venv/bin/activate
+python scripts/check_openalex.py
+```
+
+**做完看到**：打印 `25` 左右（实测 2 秒左右返回 25 条）。如果是 0，先看返回的 JSON 结构是不是变了。
+
+**两个一定会遇到的报错**：
+
+| 报错 | 原因 | 处理 |
+|---|---|---|
+| `ModuleNotFoundError: No module named 'app'` | 脚本放在仓库根目录（或 `backend/` 之外的任何地方），`app` 不在 `sys.path` 里 | 把脚本挪到 `backend/` 下，或加上面那三行 `sys.path` 引导；运行时也别忘 `source .venv/bin/activate` |
+| `HTTPStatusError: 429 Too Many Requests` | 不是网络不通，是 **OpenAlex 对"匿名搜索"临时限流**。响应体原文：`Anonymous search is temporarily rate-limited while the search cluster is under elevated load.` | 按 `retry-after`（通常 10–40 秒）等一会儿再试，命中率很高；反复无效就去申请免费 key，设 `OPENALEX_API_KEY` |
+
+> 429 出现时**说明网络是通的**——服务器都回你 JSON 了。判断"能不能连上"只看有没有响应，不要把它当成连不上。
+>
+> 三档应对，从省事到彻底：
+> 1. 等一下重试（`backend/scripts/check_openalex.py` 已自动读 `retry-after` 重试 3 次，实测一次就过）；
+> 2. 用 `filter` 查询绕开搜索集群，临时验证连通性：
+>    ```bash
+>    curl -s -o /dev/null -w '%{http_code}\n' \
+>      'https://api.openalex.org/works?filter=publication_year:2024&per-page=1'
+>    ```
+> 3. 申请免费 API key（<https://openalex.org/rest-api> → Settings → API key），`export OPENALEX_API_KEY=xxx` 后不再受限。
+
+> 完整的带重试版本已经写在 `backend/scripts/check_openalex.py`：成功返回 0，被限流返回 2，真失败返回 1。要改业务逻辑直接改它就行。
+>
+> 脚本名别叫 `test.py`：容易和后面阶段 5 的 pytest 混淆，`check_xxx.py` 更清楚。
 
 > **注意**：这里先只验证"能拿到"，入库放到 Step 0.7。
 

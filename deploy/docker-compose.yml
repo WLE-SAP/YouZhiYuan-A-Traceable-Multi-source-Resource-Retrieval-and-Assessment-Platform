@@ -1,5 +1,10 @@
 # 项目名固定成 ASCII。不写这行时 compose 会拿当前目录名（deploy）当项目名，
 # 于是看不到已有的 youzhiyuan-* 容器，还会另起一套 deploy-* 同端口冲突。
+#
+# 不设 restart 策略：容器不会开机自启，需要时手动开
+#   开工：cd deploy && docker compose up -d
+#   收工：docker compose stop        （保留容器和数据，下次 up -d 秒起）
+#   彻底清：docker compose down      （删容器，数据仍在 ./data/pg）
 name: youzhiyuan
 
 services:
