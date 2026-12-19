@@ -2,6 +2,12 @@
 
 本文件记录面向用户和开发者的可见变化。格式参考 Keep a Changelog，版本号遵循 SemVer。
 
+## [Unreleased]
+
+### 修复
+
+- CI 前端任务改用 Node.js 24，以满足 pnpm 11 对 Node.js 22.13+ 的要求；README 与 `frontend/package.json` 同步标明最低 Node 版本。
+
 ## [0.8.0] - 2026-12-19
 
 完整版本说明见 [docs/releases/v0.8.0.md](docs/releases/v0.8.0.md)。
