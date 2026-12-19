@@ -1,0 +1,1251 @@
+{
+  "source": "crossref",
+  "queries": [
+    "information retrieval",
+    "machine learning",
+    "python"
+  ],
+  "generated_at": "2026-12-19T02:37:32.980167+00:00",
+  "count": 30,
+  "items": [
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-0-585-32090-8_2",
+      "title": "Information Retrieval System Capabilities",
+      "url": "https://doi.org/10.1007/978-0-585-32090-8_2",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/978-0-585-32090-8_2",
+      "tags": [],
+      "citation_count": 1,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer US",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/0-306-47031-4_10",
+      "title": "Multimedia Information Retrieval",
+      "url": "https://doi.org/10.1007/0-306-47031-4_10",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/0-306-47031-4_10",
+      "tags": [],
+      "citation_count": 1,
+      "stars": 0,
+      "extra": {
+        "publisher": "Kluwer Academic Publishers",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-3-540-75148-9_2",
+      "title": "Information Retrieval Preliminaries",
+      "url": "https://doi.org/10.1007/978-3-540-75148-9_2",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Jin Zhang"
+      ],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/978-3-540-75148-9_2",
+      "tags": [],
+      "citation_count": 1,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer Berlin Heidelberg",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/0-306-47019-5_5",
+      "title": "Distributed Information Retrieval",
+      "url": "https://doi.org/10.1007/0-306-47019-5_5",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Jamie Callan"
+      ],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/0-306-47019-5_5",
+      "tags": [],
+      "citation_count": 79,
+      "stars": 0,
+      "extra": {
+        "publisher": "Kluwer Academic Publishers",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-3-540-75148-9_1",
+      "title": "Information Retrieval and Visualization",
+      "url": "https://doi.org/10.1007/978-3-540-75148-9_1",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Jin Zhang"
+      ],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/978-3-540-75148-9_1",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer Berlin Heidelberg",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/0-306-47031-4_1",
+      "title": "Introduction to Information Retrieval Systems",
+      "url": "https://doi.org/10.1007/0-306-47031-4_1",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "入门",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/0-306-47031-4_1",
+      "tags": [],
+      "citation_count": 1,
+      "stars": 0,
+      "extra": {
+        "publisher": "Kluwer Academic Publishers",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/0-306-47019-5_1",
+      "title": "Combining Approaches to Information Retrieval",
+      "url": "https://doi.org/10.1007/0-306-47019-5_1",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "W. Bruce Croft"
+      ],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/0-306-47019-5_1",
+      "tags": [],
+      "citation_count": 42,
+      "stars": 0,
+      "extra": {
+        "publisher": "Kluwer Academic Publishers",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-0-585-32090-8_8",
+      "title": "Information Visualization",
+      "url": "https://doi.org/10.1007/978-0-585-32090-8_8",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/978-0-585-32090-8_8",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer US",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-0-585-32090-8_10",
+      "title": "Information System Evaluation",
+      "url": "https://doi.org/10.1007/978-0-585-32090-8_10",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": null,
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/978-0-585-32090-8_10",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer US",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/b102478",
+      "title": "Information Retrieval Systems",
+      "url": "https://doi.org/10.1007/b102478",
+      "kind": "paper",
+      "resource_type": "book",
+      "difficulty": "通用",
+      "published_at": "1997-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": "The Information Retrieval Series",
+      "doi": "10.1007/b102478",
+      "tags": [],
+      "citation_count": 1,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer US",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1997,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "1997-01-01T00:00:00Z",
+              "timestamp": 852076800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "http://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1093/oso/9780198828044.003.0003",
+      "title": "Machine learning with sklearn",
+      "url": "https://doi.org/10.1093/oso/9780198828044.003.0003",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2019-11-28",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "This chapter’s goal is to show how to apply machine learning algorithms in a general setting using some classic methods. In particular, it demonstrates how to apply three important machine learning algorithms, a support vector classifier (SVC), a random forest classifier (RFC), and a multilayer perceptron (MLP). While many of the methods studied later go beyond these now classic methods, this does not mean that these methods are obsolete. Also, the algorithms discussed here provide some form of baseline to discuss advanced methods like probabilistic reasoning and deep learning. The aim here is to demonstrate that applying machine learning methods based on machine learning libraries is not very difficult. It offers an opportunity to discuss evaluation techniques that are very important in practice.",
+      "lang": "en",
+      "authors": [
+        "Thomas P. Trappenberg"
+      ],
+      "venue": "Fundamentals of Machine Learning",
+      "doi": "10.1093/oso/9780198828044.003.0003",
+      "tags": [],
+      "citation_count": 19,
+      "stars": 0,
+      "extra": {
+        "publisher": "Oxford University Press",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1002/9781119902881",
+      "title": "Optimization and Machine Learning",
+      "url": "https://doi.org/10.1002/9781119902881",
+      "kind": "paper",
+      "resource_type": "monograph",
+      "difficulty": "通用",
+      "published_at": "2022-02-25",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": null,
+      "doi": "10.1002/9781119902881",
+      "tags": [],
+      "citation_count": 1,
+      "stars": 0,
+      "extra": {
+        "publisher": "Wiley",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  25
+                ]
+              ],
+              "date-time": "2022-02-25T00:00:00Z",
+              "timestamp": 1645747200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1093/oso/9780190941659.003.0001",
+      "title": "Why Use Automated Machine Learning?",
+      "url": "https://doi.org/10.1093/oso/9780190941659.003.0001",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2021-07-22",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "Machine learning is involved in search, translation, detecting depression, likelihood of college dropout, finding lost children, and to sell all kinds of products. While barely beyond its inception, the current machine learning revolution will affect people and organizations no less than the Industrial Revolution’s effect on weavers and many other skilled laborers. Machine learning will automate hundreds of millions of jobs that were considered too complex for machines ever to take over even a decade ago, including driving, flying, painting, programming, and customer service, as well as many of the jobs previously reserved for humans in the fields of finance, marketing, operations, accounting, and human resources. This section explains how automated machine learning addresses exploratory data analysis, feature engineering, algorithm selection, hyperparameter tuning, and model diagnostics. The section covers the eight criteria considered essential for AutoML to have significant impact: accuracy, productivity, ease of use, understanding and learning, resource availability, process transparency, generalization , and recommended actions.",
+      "lang": "en",
+      "authors": [
+        "Kai R. Larsen",
+        "Daniel S. Becker"
+      ],
+      "venue": "Automated Machine Learning for Business",
+      "doi": "10.1093/oso/9780190941659.003.0001",
+      "tags": [],
+      "citation_count": 10,
+      "stars": 0,
+      "extra": {
+        "publisher": "Oxford University Press",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1023/a:1022661713654",
+      "title": "Machine Learning and Qualitative Reasoning",
+      "url": "https://doi.org/10.1023/a:1022661713654",
+      "kind": "paper",
+      "resource_type": "journal-article",
+      "difficulty": "通用",
+      "published_at": "1994-03-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Ivan Bratko"
+      ],
+      "venue": "Machine Learning",
+      "doi": "10.1023/a:1022661713654",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer Science and Business Media LLC",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1994,
+                  3,
+                  1
+                ]
+              ],
+              "date-time": "1994-03-01T00:00:00Z",
+              "timestamp": 762480000000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1994,
+                  3,
+                  1
+                ]
+              ],
+              "date-time": "1994-03-01T00:00:00Z",
+              "timestamp": 762480000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1002/9781119902881.fmatter",
+      "title": "Front Matter",
+      "url": "https://doi.org/10.1002/9781119902881.fmatter",
+      "kind": "paper",
+      "resource_type": "other",
+      "difficulty": "通用",
+      "published_at": "2022-02-25",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": "Optimization and Machine Learning",
+      "doi": "10.1002/9781119902881.fmatter",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Wiley",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  25
+                ]
+              ],
+              "date-time": "2022-02-25T00:00:00Z",
+              "timestamp": 1645747200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1023/a:1022896407371",
+      "title": "Machine Learning and Concept Formation",
+      "url": "https://doi.org/10.1023/a:1022896407371",
+      "kind": "paper",
+      "resource_type": "journal-article",
+      "difficulty": "通用",
+      "published_at": "1987-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Pat Langley"
+      ],
+      "venue": "Machine Learning",
+      "doi": "10.1023/a:1022896407371",
+      "tags": [],
+      "citation_count": 3,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer Science and Business Media LLC",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1987,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "1987-09-01T00:00:00Z",
+              "timestamp": 557452800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1987,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "1987-09-01T00:00:00Z",
+              "timestamp": 557452800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1023/a:1022665512030",
+      "title": "Machine Learning: A Maturing Field",
+      "url": "https://doi.org/10.1023/a:1022665512030",
+      "kind": "paper",
+      "resource_type": "journal-article",
+      "difficulty": "通用",
+      "published_at": "1992-06-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Jaime Carbonell"
+      ],
+      "venue": "Machine Learning",
+      "doi": "10.1023/a:1022665512030",
+      "tags": [],
+      "citation_count": 2,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer Science and Business Media LLC",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1992,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "1992-06-01T00:00:00Z",
+              "timestamp": 707356800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1992,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "1992-06-01T00:00:00Z",
+              "timestamp": 707356800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.3390/books978-3-7258-8744-6",
+      "title": "Machine Learning",
+      "url": "https://doi.org/10.3390/books978-3-7258-8744-6",
+      "kind": "paper",
+      "resource_type": "book",
+      "difficulty": "通用",
+      "published_at": "2026-09-21",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [],
+      "venue": null,
+      "doi": "10.3390/books978-3-7258-8744-6",
+      "tags": [],
+      "citation_count": 8,
+      "stars": 0,
+      "extra": {
+        "publisher": "MDPI",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1023/a:1022603230145",
+      "title": "Research Papers in Machine Learning",
+      "url": "https://doi.org/10.1023/a:1022603230145",
+      "kind": "paper",
+      "resource_type": "journal-article",
+      "difficulty": "通用",
+      "published_at": "1987-11-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Pat Langley"
+      ],
+      "venue": "Machine Learning",
+      "doi": "10.1023/a:1022603230145",
+      "tags": [],
+      "citation_count": 2,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer Science and Business Media LLC",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1987,
+                  11,
+                  1
+                ]
+              ],
+              "date-time": "1987-11-01T00:00:00Z",
+              "timestamp": 562723200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1987,
+                  11,
+                  1
+                ]
+              ],
+              "date-time": "1987-11-01T00:00:00Z",
+              "timestamp": 562723200000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1023/a:1022854429410",
+      "title": "Editorial: Human and Machine Learning",
+      "url": "https://doi.org/10.1023/a:1022854429410",
+      "kind": "paper",
+      "resource_type": "journal-article",
+      "difficulty": "通用",
+      "published_at": "1986-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Pat Langley"
+      ],
+      "venue": "Machine Learning",
+      "doi": "10.1023/a:1022854429410",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer Science and Business Media LLC",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1986,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "1986-09-01T00:00:00Z",
+              "timestamp": 525916800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  1986,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "1986-09-01T00:00:00Z",
+              "timestamp": 525916800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-1-4842-7774-4_1",
+      "title": "Python Programming",
+      "url": "https://doi.org/10.1007/978-1-4842-7774-4_1",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2021-11-21",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Philip Joyce"
+      ],
+      "venue": "C and Python Applications",
+      "doi": "10.1007/978-1-4842-7774-4_1",
+      "tags": [],
+      "citation_count": 4,
+      "stars": 0,
+      "extra": {
+        "publisher": "Apress",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  11,
+                  21
+                ]
+              ],
+              "date-time": "2021-11-21T00:00:00Z",
+              "timestamp": 1637452800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  11,
+                  21
+                ]
+              ],
+              "date-time": "2021-11-21T00:00:00Z",
+              "timestamp": 1637452800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-1-4842-7996-0_1",
+      "title": "Installing Python",
+      "url": "https://doi.org/10.1007/978-1-4842-7996-0_1",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2022-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Moshe Zadka"
+      ],
+      "venue": "DevOps in Python",
+      "doi": "10.1007/978-1-4842-7996-0_1",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Apress",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2022-01-01T00:00:00Z",
+              "timestamp": 1640995200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2022-01-01T00:00:00Z",
+              "timestamp": 1640995200000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-1-4842-7774-4_4",
+      "title": "SQL in Python",
+      "url": "https://doi.org/10.1007/978-1-4842-7774-4_4",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2021-11-21",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Philip Joyce"
+      ],
+      "venue": "C and Python Applications",
+      "doi": "10.1007/978-1-4842-7774-4_4",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Apress",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  11,
+                  21
+                ]
+              ],
+              "date-time": "2021-11-21T00:00:00Z",
+              "timestamp": 1637452800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  11,
+                  21
+                ]
+              ],
+              "date-time": "2021-11-21T00:00:00Z",
+              "timestamp": 1637452800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-1-4842-7774-4_5",
+      "title": "Embedded Python",
+      "url": "https://doi.org/10.1007/978-1-4842-7774-4_5",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2021-11-21",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Philip Joyce"
+      ],
+      "venue": "C and Python Applications",
+      "doi": "10.1007/978-1-4842-7774-4_5",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Apress",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  11,
+                  21
+                ]
+              ],
+              "date-time": "2021-11-21T00:00:00Z",
+              "timestamp": 1637452800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  11,
+                  21
+                ]
+              ],
+              "date-time": "2021-11-21T00:00:00Z",
+              "timestamp": 1637452800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-3-319-51385-0_4",
+      "title": "Python, Heritage, and Michael Palin’s Diaries",
+      "url": "https://doi.org/10.1007/978-3-319-51385-0_4",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2017-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Peter Clandfield"
+      ],
+      "venue": "Python beyond Python",
+      "doi": "10.1007/978-3-319-51385-0_4",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer International Publishing",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2017,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2017-01-01T00:00:00Z",
+              "timestamp": 1483228800000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-1-4842-4433-3_1",
+      "title": "Installing Python",
+      "url": "https://doi.org/10.1007/978-1-4842-4433-3_1",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2019-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Moshe Zadka"
+      ],
+      "venue": "DevOps in Python",
+      "doi": "10.1007/978-1-4842-4433-3_1",
+      "tags": [],
+      "citation_count": 2,
+      "stars": 0,
+      "extra": {
+        "publisher": "Apress",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2019,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2019-01-01T00:00:00Z",
+              "timestamp": 1546300800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "http://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-3-319-51385-0_12",
+      "title": "Superman in the Python Universe",
+      "url": "https://doi.org/10.1007/978-3-319-51385-0_12",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2017-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Robert G. Weiner"
+      ],
+      "venue": "Python beyond Python",
+      "doi": "10.1007/978-3-319-51385-0_12",
+      "tags": [],
+      "citation_count": 2,
+      "stars": 0,
+      "extra": {
+        "publisher": "Springer International Publishing",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2017,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2017-01-01T00:00:00Z",
+              "timestamp": 1483228800000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1079/cabicompendium.116647",
+      "title": "Python sebae (African rock python)",
+      "url": "https://doi.org/10.1079/cabicompendium.116647",
+      "kind": "paper",
+      "resource_type": "dataset",
+      "difficulty": "通用",
+      "published_at": "2019-11-22",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": null,
+      "authors": [
+        "CABI"
+      ],
+      "venue": "CABI Compendium",
+      "doi": "10.1079/cabicompendium.116647",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "CABI Publishing",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1117/3.100015.ch1",
+      "title": "Python",
+      "url": "https://doi.org/10.1117/3.100015.ch1",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2024-02-07",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": null,
+      "authors": [
+        "Daniel Mulkey"
+      ],
+      "venue": "Optics Using Python",
+      "doi": "10.1117/3.100015.ch1",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "SPIE",
+        "license": []
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.1007/978-1-4842-5831-6_2",
+      "title": "Python Versions",
+      "url": "https://doi.org/10.1007/978-1-4842-5831-6_2",
+      "kind": "paper",
+      "resource_type": "book-chapter",
+      "difficulty": "通用",
+      "published_at": "2020-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": false,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Coen de Groot"
+      ],
+      "venue": "Python Basics",
+      "doi": "10.1007/978-1-4842-5831-6_2",
+      "tags": [],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "publisher": "Apress",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2020,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2020-01-01T00:00:00Z",
+              "timestamp": 1577836800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "http://www.springer.com/tdm"
+          }
+        ]
+      },
+      "fetched_at": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# 将 your-domain.example 换成已解析到服务器的域名；Caddy 会自动申请 HTTPS。
+your-domain.example {
+    encode gzip
+
+    handle /api/* {
+        reverse_proxy backend:8000
+    }
+
+    handle /docs* {
+        reverse_proxy backend:8000
+    }
+
+    handle /openapi.json {
+        reverse_proxy backend:8000
+    }
+
+    handle {
+        reverse_proxy frontend:3000
+    }
+}
+

@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f5f1e8;
+  --paper-deep: #ebe4d6;
+  --ink: #1c2b27;
+  --moss: #1f6b58;
+  --moss-dark: #154c3f;
+  --rust: #b4532f;
+  --line: #d9d1c1;
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(1100px 620px at 88% -8%, rgba(31, 107, 88, 0.13), transparent 62%),
+    radial-gradient(900px 520px at -8% 18%, rgba(180, 83, 47, 0.08), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.34), transparent 34%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(31, 107, 88, 0.22);
+}
+
+::placeholder {
+  color: #8a938e;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.24em] text-moss;
+  }
+
+  .paper-panel {
+    @apply border border-line/80 bg-[#fbf8f1]/95 shadow-paper;
+  }
+
+  .soft-panel {
+    @apply border border-line/70 bg-[#f8f4eb]/70;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-moss px-5 py-2.5 text-sm font-semibold text-paper transition hover:bg-moss-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-paper disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-transparent px-4 py-2 text-sm font-medium text-ink transition hover:border-moss/50 hover:bg-mosslight/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-paper;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line/80 bg-[#fbf8f1] px-3 py-1 text-xs font-medium text-ink/80;
+  }
+
+  .chip-active {
+    @apply border-moss/60 bg-moss text-paper;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-line bg-[#fbf8f1] px-3 py-2 text-sm text-ink outline-none transition placeholder:text-muted/70 focus:border-moss/70 focus:ring-2 focus:ring-mosslight;
+  }
+
+  .link-quiet {
+    @apply text-moss underline decoration-moss/25 underline-offset-4 transition hover:text-moss-dark hover:decoration-moss/60;
+  }
+
+  .brand-seal {
+    @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[11px] bg-rust font-serif text-2xl font-bold leading-none text-paper shadow-[inset_0_0_0_3px_rgba(245,241,232,0.16)];
+  }
+
+  .metric-bar {
+    @apply h-1.5 overflow-hidden rounded-full bg-line/70;
+  }
+
+  .metric-fill {
+    @apply h-full rounded-full transition-all duration-500;
+  }
+
+  .prose-editorial h2 {
+    @apply mt-10 font-serif text-2xl font-semibold text-ink;
+  }
+
+  .prose-editorial h3 {
+    @apply mt-7 font-serif text-xl font-semibold text-ink;
+  }
+
+  .prose-editorial p {
+    @apply mt-3 text-[15px] leading-7 text-ink/75;
+  }
+
+  .prose-editorial li {
+    @apply ml-5 mt-2 list-disc text-[15px] leading-7 text-ink/75 marker:text-moss/60;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .writing-vertical {
+    writing-mode: vertical-rl;
+  }
+
+  .skeleton {
+    background: linear-gradient(90deg, #e8e1d3 25%, #f3eee3 37%, #e8e1d3 63%);
+    background-size: 800px 100%;
+    animation: shimmer 1.6s linear infinite;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9c0ae;
+  border-radius: 999px;
+  border: 2px solid var(--paper);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+

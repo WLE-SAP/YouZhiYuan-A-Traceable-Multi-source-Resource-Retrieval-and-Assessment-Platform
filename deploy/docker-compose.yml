@@ -1,24 +1,73 @@
-# 项目名固定成 ASCII。不写这行时 compose 会拿当前目录名（deploy）当项目名，
-# 于是看不到已有的 youzhiyuan-* 容器，还会另起一套 deploy-* 同端口冲突。
-#
-# 不设 restart 策略：容器不会开机自启，需要时手动开
-#   开工：cd deploy && docker compose up -d
-#   收工：docker compose stop        （保留容器和数据，下次 up -d 秒起）
-#   彻底清：docker compose down      （删容器，数据仍在 ./data/pg）
 name: youzhiyuan
 
 services:
   db:
     image: pgvector/pgvector:pg16
     environment:
+      POSTGRES_USER: postgres
       POSTGRES_PASSWORD: devpass
       POSTGRES_DB: youzhiyuan
     ports:
       - "5432:5432"
     volumes:
       - ./data/pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d youzhiyuan"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
 
   redis:
     image: redis:7-alpine
     ports:
       - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build:
+      context: ../backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:devpass@db:5432/youzhiyuan
+      REDIS_URL: redis://redis:6379/0
+      AUTO_CREATE_TABLES: "true"
+      AUTO_SEED: "true"
+      CONTACT_EMAIL: ${CONTACT_EMAIL:-3072666956@qq.com}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-youzhiyuan-dev}
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)\""]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+
+  frontend:
+    build:
+      context: ../frontend
+      args:
+        BACKEND_ORIGIN: http://backend:8000
+    environment:
+      BACKEND_ORIGIN: http://backend:8000
+      NEXT_PUBLIC_API_BASE_URL: /api
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "node -e \"fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))\""]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 20s

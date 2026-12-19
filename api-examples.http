@@ -1,0 +1,55 @@
+### 邮知源 API 示例（VS Code REST Client 扩展）
+### 先启动后端：cd backend; .venv\Scripts\python.exe -m uvicorn app.main:app --reload
+
+@base = http://127.0.0.1:8000
+@adminToken = youzhiyuan-dev
+
+### 健康检查
+GET {{base}}/api/health
+
+### 英文检索
+GET {{base}}/api/search?q=information%20retrieval&limit=5
+
+### 中文检索与分页
+GET {{base}}/api/search?q=信息检索&limit=5&offset=0
+
+### 课程复习场景
+GET {{base}}/api/search?scene=course_review&limit=5
+
+### 按类别和来源筛选
+GET {{base}}/api/search?kind=paper&source=arxiv&has_fulltext=true&sort=trust&limit=5
+
+### 详情与引用
+GET {{base}}/api/items/32
+GET {{base}}/api/items/32/citation?style=gbt7714
+GET {{base}}/api/items/32/citation?style=bibtex
+
+### 数据源、配置与统计
+GET {{base}}/api/sources
+GET {{base}}/api/config
+GET {{base}}/api/stats
+GET {{base}}/api/scenes
+
+### 记录一次点击（修改 result_id 为实际结果 ID）
+POST {{base}}/api/events
+Content-Type: application/json
+
+{
+  "query": "information retrieval",
+  "result_id": 32,
+  "clicked_url": "https://arxiv.org/abs/1706.03762",
+  "position": 1,
+  "dwell_ms": 1500,
+  "session_id": "rest-client-demo"
+}
+
+### 事件统计
+GET {{base}}/api/events/stats
+
+### 管理接口：检查 robots（本地默认令牌）
+GET {{base}}/api/admin/robots?url=https%3A%2F%2Fexample.com
+X-Admin-Token: {{adminToken}}
+
+### 管理接口：采集单个源（会访问外部接口，按需取消注释）
+# POST {{base}}/api/admin/ingest?source=openalex&q=information%20retrieval&limit=5
+# X-Admin-Token: {{adminToken}}

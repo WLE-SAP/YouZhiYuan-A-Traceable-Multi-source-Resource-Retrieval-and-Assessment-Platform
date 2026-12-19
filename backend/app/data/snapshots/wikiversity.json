@@ -1,0 +1,1062 @@
+{
+  "source": "wikiversity",
+  "queries": [
+    "computer science",
+    "python",
+    "data structures"
+  ],
+  "generated_at": "2026-12-19T02:37:32.990825+00:00",
+  "count": 30,
+  "items": [
+    {
+      "source": "wikiversity",
+      "source_id": "12694",
+      "title": "Introductory Discrete Mathematics for Computer Science",
+      "url": "https://en.wikiversity.org/wiki/Introductory_Discrete_Mathematics_for_Computer_Science",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-07",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This is the first of two discrete math subjects for students of Computer Science at Wikiversity. The second course is called Discrete Mathematics for Computer Science. This page is tailored to provide you with introductory topics and problems in discrete mathematics. It is a prerequisite for Analysis of Algorithms, which is fundamental to any computing practices that require optimal performance in the face of limited resources. Discrete mathematics is the part of mathematics devoted to the study of discrete (i.e. distinct) objects. In general, it is used whenever objects are counted, when relationships between finite (or countable) sets are studied, and when processes involving a finite number of steps are analyzed. It is important for computer science because in computing machines, information is stored and manipulated in a discrete fashion.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 12694,
+        "wordcount": 11169,
+        "lastrevid": 2791654
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "4754",
+      "title": "Computer science program",
+      "url": "https://en.wikiversity.org/wiki/Computer_science_program",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-03-22",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Unofficial master program listing for all learning projects that are used by Computer Science Topics. This is a list of all the learning projects offered by the school of computer science. This list attempts to maintain a prerequisite tree between learning projects, as well as to identify some of the key goals and topics of each learning project so that these can be reused rather than reduplicated everywhere.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 4754,
+        "wordcount": 7291,
+        "lastrevid": 2489140
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "233191",
+      "title": "AP Computer Science Principles",
+      "url": "https://en.wikiversity.org/wiki/AP_Computer_Science_Principles",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-30",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "AP Computer Science Principles is an introductory college-level computing course that introduces students to the breadth of the field of computer science. Students learn to design and evaluate solutions and to apply computer science to solve problems through the development of algorithms and programs. They incorporate abstraction into programs and use data to discover new knowledge. Students also explain how computing innovations and computing systems—including the internet—work, explore their potential impacts, and contribute to a computing culture that is collaborative and ethical. Advanced Placement examinations (AP exams) are exams offered in United States by the College Board and are taken each May by students. The tests are the culmination of year-long Advanced Placement (AP) courses. AP exams (with few exceptions) have a multiple-choice section and a free-response section.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 233191,
+        "wordcount": 1526,
+        "lastrevid": 2843381
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "5183",
+      "title": "Introduction to Computer Science",
+      "url": "https://en.wikiversity.org/wiki/Introduction_to_Computer_Science",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-07",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 5183,
+        "wordcount": 5833,
+        "lastrevid": 2794455
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "116801",
+      "title": "Computer Science Course Listing",
+      "url": "https://en.wikiversity.org/wiki/Computer_Science_Course_Listing",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Welcome to the full course listing for courses in The School of Computer Science This is only a tentative listing of courses. If there's a course you'd like to see here, just add an empty link to it the course offering below. The sky is the limit. Well, not really, because we can't compute that.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 116801,
+        "wordcount": 5566,
+        "lastrevid": 2619326
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "134528",
+      "title": "Computer science/Help",
+      "url": "https://en.wikiversity.org/wiki/Computer_science/Help",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 134528,
+        "wordcount": 2654,
+        "lastrevid": 2696342
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "134508",
+      "title": "Computer science/Specialized departments",
+      "url": "https://en.wikiversity.org/wiki/Computer_science/Specialized_departments",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2025-11-15",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 134508,
+        "wordcount": 1921,
+        "lastrevid": 2305512
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "6028",
+      "title": "Basics of computer architecture",
+      "url": "https://en.wikiversity.org/wiki/Basics_of_computer_architecture",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2025-11-15",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This is a lesson from the course Introduction to Computer Science, which is a part of The School of Computer Science.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 6028,
+        "wordcount": 3909,
+        "lastrevid": 2486624
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "49645",
+      "title": "Introduction to Computers/What is a computer",
+      "url": "https://en.wikiversity.org/wiki/Introduction_to_Computers/What_is_a_computer",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Course Navigation What is a computer? A lesson in Introduction to Computers, a course in School:Computer Science",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 49645,
+        "wordcount": 5115,
+        "lastrevid": 2707780
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "194793",
+      "title": "UTPA STEM/CBI Courses Organized by STEM Category/Engineering and Computer Science/Computer Science",
+      "url": "https://en.wikiversity.org/wiki/UTPA_STEM/CBI_Courses_Organized_by_STEM_Category/Engineering_and_Computer_Science/Computer_Science",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2023-10-01",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Courses Assembly Programming Computer Networks Computer Science Databases Data Structures Digital Systems Microprocessor Systems Operating Systems",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 194793,
+        "wordcount": 317,
+        "lastrevid": 2561372
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "216741",
+      "title": "Python",
+      "url": "https://en.wikiversity.org/wiki/Python",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-13",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Python is a widely used high-level, general-purpose, interpreted, dynamic programming language. Its design philosophy emphasizes code readability, and its syntax allows programmers to express concepts in fewer lines of code than possible in other popular programming languages.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 216741,
+        "wordcount": 3467,
+        "lastrevid": 2840053
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "7302",
+      "title": "Python Concepts/Operators",
+      "url": "https://en.wikiversity.org/wiki/Python_Concepts/Operators",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-08",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 7302,
+        "wordcount": 7978,
+        "lastrevid": 2721514
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "57887",
+      "title": "Python Concepts/Why learn Python",
+      "url": "https://en.wikiversity.org/wiki/Python_Concepts/Why_learn_Python",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 57887,
+        "wordcount": 9484,
+        "lastrevid": 2402918
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "208481",
+      "title": "Python Programming",
+      "url": "https://en.wikiversity.org/wiki/Python_Programming",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-11-17",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Python is a widely used high-level, general-purpose, interpreted, dynamic programming language. Python supports many programming paradigms, including object-oriented, functional, and procedural programming. Its design philosophy emphasizes code readability, simplicity, and its syntax allows programmers to express concepts in fewer lines of code than possible in other popular programming languages. Python is very extensible and the modularity of this language has made it popular for adding interfaces to existing applications. This course comprises 16 lessons on Python programming using Python 3. Each lesson includes a combination of Wikipedia and Internet-based readings, YouTube videos, and hands-on learning activities.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 208481,
+        "wordcount": 3798,
+        "lastrevid": 2846660
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "7228",
+      "title": "Python Concepts/Introduction and Setup",
+      "url": "https://en.wikiversity.org/wiki/Python_Concepts/Introduction_and_Setup",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 7228,
+        "wordcount": 13272,
+        "lastrevid": 2402917
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "7232",
+      "title": "Python Concepts/Basic data types",
+      "url": "https://en.wikiversity.org/wiki/Python_Concepts/Basic_data_types",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-04-06",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 7232,
+        "wordcount": 9327,
+        "lastrevid": 2688928
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "169634",
+      "title": "Python Concepts/Strings",
+      "url": "https://en.wikiversity.org/wiki/Python_Concepts/Strings",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 169634,
+        "wordcount": 43416,
+        "lastrevid": 2581938
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "172234",
+      "title": "Python Concepts/If Statement",
+      "url": "https://en.wikiversity.org/wiki/Python_Concepts/If_Statement",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 172234,
+        "wordcount": 13029,
+        "lastrevid": 2623502
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "212676",
+      "title": "Python Programming/Variables",
+      "url": "https://en.wikiversity.org/wiki/Python_Programming/Variables",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-11-17",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This lesson introduces variables, expressions, and statements.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 212676,
+        "wordcount": 18601,
+        "lastrevid": 2846501
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "191769",
+      "title": "Python Concepts/Try Statement",
+      "url": "https://en.wikiversity.org/wiki/Python_Concepts/Try_Statement",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-10-14",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 191769,
+        "wordcount": 24512,
+        "lastrevid": 2652584
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "7793",
+      "title": "Data structures",
+      "url": "https://en.wikiversity.org/wiki/Data_structures",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-07",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Data structures help you organize and process your data. There are many different ways of implementing them depending on available resources and whims of the programmer, but here are the general ideas behind them:",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 7793,
+        "wordcount": 12072,
+        "lastrevid": 2791272
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "27548",
+      "title": "Data Structures and Algorithms",
+      "url": "https://en.wikiversity.org/wiki/Data_Structures_and_Algorithms",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-08",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Welcome to this learning project about Data Structures and Algorithms!",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 27548,
+        "wordcount": 2821,
+        "lastrevid": 2295587
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "35546",
+      "title": "Data structures/Introduction",
+      "url": "https://en.wikiversity.org/wiki/Data_structures/Introduction",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-08-26",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Data Structures ?",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 35546,
+        "wordcount": 10554,
+        "lastrevid": 1592711
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "27922",
+      "title": "Data Structures and Algorithms/Stacks and Queues",
+      "url": "https://en.wikiversity.org/wiki/Data_Structures_and_Algorithms/Stacks_and_Queues",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-03-22",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Stacks and Queues are both special-purpose lists, that restrict how the application can access data. This is done so that the structures can optimize themselves for speed. Both data structures are very simple, can be implemented with both linked-lists and vectors, and are used in many different programming applications.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 27922,
+        "wordcount": 6674,
+        "lastrevid": 2209857
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "123915",
+      "title": "Data structures/Applications",
+      "url": "https://en.wikiversity.org/wiki/Data_structures/Applications",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-08",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "\"In most applications of data structures, we wish to perform not just a single operation but a sequence of operations, possibly having correlated behavior.\" Bold added. Data structures are used in a number of computer applications such as searching, sorting, graph traversing, finding the shortest path from one city to another, resolving traffic problems, in processing online requests or online transactions, alerting users of stock market prices, scheduling of jobs in operating systems, searching details of a student in a university data base ... and so on.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 123915,
+        "wordcount": 1234,
+        "lastrevid": 1860805
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "27923",
+      "title": "Data Structures and Algorithms/Trees and Graphs",
+      "url": "https://en.wikiversity.org/wiki/Data_Structures_and_Algorithms/Trees_and_Graphs",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-03-22",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 27923,
+        "wordcount": 7509,
+        "lastrevid": 2167632
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "28053",
+      "title": "Data Structures and Algorithms/Hash Tables",
+      "url": "https://en.wikiversity.org/wiki/Data_Structures_and_Algorithms/Hash_Tables",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-03-22",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "A hash table is a data structure. A hash table has a corresponding hash function that it used to access the data in the hash table. Analogous to how you can access and array value if you know its key (i.e. array index), even hash tables have keys. These keys are passed to the hash function, which then returns the address of the corresponding value. The key to a hash table's performance lies in its hash function. Unlike arrays which always have only 1 value per key, hash values allow a many-to-one relation between keys and values, i.e. each key points to a bucket, which can store multiple values using data structures like linked lists. Hash tables can thus provide for nearly fixed average time for insertion, deletion and accessing data, even for large amounts of data.",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 28053,
+        "wordcount": 869,
+        "lastrevid": 1150753
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "49894",
+      "title": "Data structures/Transwiki Data Structures",
+      "url": "https://en.wikiversity.org/wiki/Data_structures/Transwiki_Data_Structures",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-08-26",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 49894,
+        "wordcount": 10689,
+        "lastrevid": 1143792
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "27921",
+      "title": "Data Structures and Algorithms/Arrays, Lists and Vectors",
+      "url": "https://en.wikiversity.org/wiki/Data_Structures_and_Algorithms/Arrays,_Lists_and_Vectors",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-07",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 27921,
+        "wordcount": 6679,
+        "lastrevid": 2578235
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "wikiversity",
+      "source_id": "84998",
+      "title": "Algorithms and Data Structures",
+      "url": "https://en.wikiversity.org/wiki/Algorithms_and_Data_Structures",
+      "kind": "course",
+      "resource_type": "learning_resource",
+      "difficulty": null,
+      "published_at": null,
+      "updated_at": "2026-06-07",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Algorithm -- briefly, is a step-by-step instruction that as a whole complete a process. Usually this process solves problems such as sorting , finding data, and many other problems. It can be thought of as a recipe, with each ingredient contributing to the whole food, thus solving your problem of hunger :)",
+      "lang": "en",
+      "authors": [
+        "Wikiversity contributors"
+      ],
+      "venue": "Wikiversity",
+      "doi": null,
+      "tags": [
+        "Wikiversity",
+        "开放学习资源",
+        "课程",
+        "course",
+        "learning resource"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "pageid": 84998,
+        "wordcount": 2290,
+        "lastrevid": 2810454
+      },
+      "fetched_at": null
+    }
+  ]
+}

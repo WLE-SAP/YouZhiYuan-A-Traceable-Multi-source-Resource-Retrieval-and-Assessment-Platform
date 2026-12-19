@@ -1,0 +1,9 @@
+.venv
+.venv-packages
+.tmp
+pip-*
+__pycache__
+*.pyc
+*.db
+.pytest_cache
+tests

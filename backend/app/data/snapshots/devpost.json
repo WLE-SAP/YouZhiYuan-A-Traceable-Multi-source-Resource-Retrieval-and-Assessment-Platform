@@ -1,0 +1,361 @@
+{
+  "source": "devpost",
+  "queries": [
+    ""
+  ],
+  "generated_at": "2026-12-19T02:37:32.988827+00:00",
+  "count": 9,
+  "items": [
+    {
+      "source": "devpost",
+      "source_id": "31572",
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "url": "https://codegeist2026.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-10-27",
+      "updated_at": "2026-12-22",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Atlassian 主办的公开黑客松/创新竞赛，主题：Machine Learning/AI、Enterprise、Productivity，提交时间：Oct 27 - Dec 22, 2026，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "Atlassian"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Machine Learning/AI",
+        "Enterprise",
+        "Productivity",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 11669,
+        "submission_period": "Oct 27 - Dec 22, 2026"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "32026",
+      "title": "Open Agentic Web Challenge",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-11-11",
+      "updated_at": "2027-01-11",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Cognizant 主办的公开黑客松/创新竞赛，主题：Machine Learning/AI、Web、Social Good，提交时间：Nov 11, 2026 - Jan 11, 2027，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "Cognizant"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Machine Learning/AI",
+        "Web",
+        "Social Good",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 7213,
+        "submission_period": "Nov 11, 2026 - Jan 11, 2027"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "31893",
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-12-01",
+      "updated_at": "2027-01-25",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Twilio 主办的公开黑客松/创新竞赛，主题：Machine Learning/AI、Communication、Voice skills，提交时间：Dec 01, 2026 - Jan 25, 2027，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "Twilio"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Machine Learning/AI",
+        "Communication",
+        "Voice skills",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 5505,
+        "submission_period": "Dec 01, 2026 - Jan 25, 2027"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "31571",
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "url": "https://cloud9.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-11-17",
+      "updated_at": "2027-01-12",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Cloud9 主办的公开黑客松/创新竞赛，主题：Databases、Gaming、Machine Learning/AI，提交时间：Nov 17, 2026 - Jan 12, 2027，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "Cloud9"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Databases",
+        "Gaming",
+        "Machine Learning/AI",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 4158,
+        "submission_period": "Nov 17, 2026 - Jan 12, 2027"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "31886",
+      "title": "Build with AI - PICO Space Program",
+      "url": "https://pico-space-program.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-11-18",
+      "updated_at": "2027-02-01",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "XR Bootcamp 主办的公开黑客松/创新竞赛，主题：AR/VR、Machine Learning/AI、Web，提交时间：Nov 18, 2026 - Feb 01, 2027，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "XR Bootcamp"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "AR/VR",
+        "Machine Learning/AI",
+        "Web",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 1402,
+        "submission_period": "Nov 18, 2026 - Feb 01, 2027"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "30789",
+      "title": "Arbiter Hacks V1",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-10-20",
+      "updated_at": "2026-12-21",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Arbiter 主办的公开黑客松/创新竞赛，主题：Beginner Friendly、Machine Learning/AI、Open Ended，提交时间：Oct 20 - Dec 21, 2026，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "Arbiter"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 2612,
+        "submission_period": "Oct 20 - Dec 21, 2026"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "31787",
+      "title": "GenHacks",
+      "url": "https://genhacks-open.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-11-01",
+      "updated_at": "2026-12-26",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Shail & Sharaf 主办的公开黑客松/创新竞赛，主题：Beginner Friendly、IoT、Machine Learning/AI，提交时间：Nov 01 - Dec 26, 2026，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "Shail & Sharaf"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Beginner Friendly",
+        "IoT",
+        "Machine Learning/AI",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 1691,
+        "submission_period": "Nov 01 - Dec 26, 2026"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "31972",
+      "title": "SLAY HACKS",
+      "url": "https://slayy-hacks.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-11-07",
+      "updated_at": "2026-12-25",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "cite & slayy 主办的公开黑客松/创新竞赛，主题：Beginner Friendly、Open Ended、Machine Learning/AI，提交时间：Nov 07 - Dec 25, 2026，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "cite & slayy"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Machine Learning/AI",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 1534,
+        "submission_period": "Nov 07 - Dec 25, 2026"
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "devpost",
+      "source_id": "30740",
+      "title": "Code for Humanity",
+      "url": "https://code-for-humanity.devpost.com/",
+      "kind": "contest",
+      "resource_type": "hackathon",
+      "difficulty": "通用",
+      "published_at": "2026-07-16",
+      "updated_at": "2027-01-15",
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "nill 主办的公开黑客松/创新竞赛，主题：Education、Machine Learning/AI、Web，提交时间：Jul 16, 2026 - Jan 15, 2027，形式：Online，当前状态：open。",
+      "lang": "en",
+      "authors": [
+        "nill"
+      ],
+      "venue": "Devpost",
+      "doi": null,
+      "tags": [
+        "Education",
+        "Machine Learning/AI",
+        "Web",
+        "黑客松",
+        "hackathon",
+        "创新竞赛",
+        "编程竞赛",
+        "contest"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "open_state": "open",
+        "location": "Online",
+        "registrations_count": 1244,
+        "submission_period": "Jul 16, 2026 - Jan 15, 2027"
+      },
+      "fetched_at": null
+    }
+  ]
+}

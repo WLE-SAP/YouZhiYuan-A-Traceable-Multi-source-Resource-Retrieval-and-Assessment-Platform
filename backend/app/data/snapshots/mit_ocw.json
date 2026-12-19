@@ -1,0 +1,1064 @@
+{
+  "source": "mit_ocw",
+  "queries": [
+    "computer science",
+    "python",
+    "data structures"
+  ],
+  "generated_at": "2026-12-19T02:37:32.988827+00:00",
+  "count": 23,
+  "items": [
+    {
+      "source": "mit_ocw",
+      "source_id": "13185",
+      "title": "Mathematics for Computer Science",
+      "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2024-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course covers elementary discrete mathematics for science and engineering, with a focus on mathematical tools and proof techniques useful in computer science. Topics include logical notation, sets, relations, elementary graph theory, state machines and invariants, induction and proofs by contradiction, recurrences, asymptotic notation, elementary analysis of algorithms, elementary number theory and cryptography, permutations and combinations, counting tools, and discrete probability.",
+      "lang": "en",
+      "authors": [
+        "Dr. Zachary Abel",
+        "Dr. Brynmor Chapman",
+        "Prof. Erik Demaine"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Mathematics",
+        "Computation",
+        "Algorithms and Data Structures",
+        "Electrical Engineering and Computer Science",
+        "Lecture Videos",
+        "Lecture Notes",
+        "Readings",
+        "Problem Sets"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.1200J",
+        "department": [
+          "Electrical Engineering and Computer Science",
+          "Mathematics"
+        ],
+        "semester": "Spring",
+        "year": 2024,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "11979",
+      "title": "Mathematics for Computer Science",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2015-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This subject offers an interactive introduction to discrete mathematics oriented toward computer science and engineering. The subject coverage divides roughly into thirds: 1. Fundamental concepts of mathematics: Definitions, proofs, sets, functions, relations. 2. Discrete structures: graphs, state machines, modular arithmetic, counting. 3. Discrete probability theory. On completion of 6.042J, students will be able to explain and apply the basic methods of discrete (noncontinuous) mathematics in computer science. They will be able to use these methods in subsequent courses in the design and analysis of algorithms, computability theory, software engineering, and computer systems. This course is part of the {{% resource_link \"70d06f44-b623-42be-9057-dc4b4773a7d6\" \"Open Learning Library\" %}}, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling.",
+      "lang": "en",
+      "authors": [
+        "Prof. Adam Chlipala",
+        "Prof. Albert R. Meyer"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Mathematics",
+        "Probability and Statistics",
+        "Applied Mathematics",
+        "Electrical Engineering and Computer Science",
+        "Lecture Videos",
+        "Lecture Notes",
+        "Problem Sets",
+        "Exams",
+        "Open Textbooks"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.042J",
+        "department": [
+          "Electrical Engineering and Computer Science",
+          "Mathematics"
+        ],
+        "semester": "Spring",
+        "year": 2015,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "11084",
+      "title": "Mathematics for Computer Science",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2010-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course covers elementary discrete mathematics for computer science and engineering. It emphasizes mathematical definitions and proofs as well as applicable methods. Topics include formal logic notation, proof methods; induction, well-ordering; sets, relations; elementary graph theory; integer congruences; asymptotic notation and growth of functions; permutations and combinations, counting principles; discrete probability. Further selected topics may also be covered, such as recursive definition and structural induction; state machines and invariants; recurrences; generating functions.",
+      "lang": "en",
+      "authors": [
+        "Dr. Marten van Dijk",
+        "Prof. Tom Leighton"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Mathematics",
+        "Probability and Statistics",
+        "Applied Mathematics",
+        "Discrete Mathematics",
+        "Electrical Engineering and Computer Science",
+        "Problem Sets",
+        "Lecture Videos",
+        "Exams",
+        "Exam Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.042J",
+        "department": [
+          "Electrical Engineering and Computer Science",
+          "Mathematics"
+        ],
+        "semester": "Fall",
+        "year": 2010,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "7952",
+      "title": "Computational Cognitive Science",
+      "url": "https://ocw.mit.edu/courses/9-52-c-computational-cognitive-science-spring-2003/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2003-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "An introduction to computational theories of human cognition. Emphasizes questions of inductive learning and inference, and the representation of knowledge. Project required for graduate credit. This class is suitable for intermediate to advanced undergraduates or graduate students specializing in cognitive science, artificial intelligence, and related fields.",
+      "lang": "en",
+      "authors": [
+        "Prof. Joshua Tenenbaum"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Science",
+        "Systems Engineering",
+        "Cognitive Science",
+        "Computational Science and Engineering",
+        "Brain and Cognitive Sciences",
+        "Written Assignments"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "9.52-C",
+        "department": [
+          "Brain and Cognitive Sciences"
+        ],
+        "semester": "Spring",
+        "year": 2003,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "11080",
+      "title": "Mathematics for Computer Science",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2005/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2005-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This is an introductory course in Discrete Mathematics oriented toward Computer Science and Engineering. The course divides roughly into thirds: 1. Fundamental Concepts of Mathematics: Definitions, Proofs, Sets, Functions, Relations 2. Discrete Structures: Modular Arithmetic, Graphs, State Machines, Counting 3. Discrete Probability Theory A version of this course from a previous term was also taught as part of the {{% resource_link \"f66477a5-5aba-477f-950d-1cfaeeafd604\" \"Singapore-MIT Alliance\" %}} (SMA) programme as course number SMA 5512 (Mathematics for Computer Science).",
+      "lang": "en",
+      "authors": [
+        "Prof. Albert R. Meyer",
+        "Prof. Ronitt Rubinfeld"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Mathematics",
+        "Probability and Statistics",
+        "Applied Mathematics",
+        "Discrete Mathematics",
+        "Electrical Engineering and Computer Science",
+        "Lecture Notes",
+        "Problem Sets",
+        "Problem Set Solutions",
+        "Exams",
+        "Exam Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.042J",
+        "department": [
+          "Electrical Engineering and Computer Science",
+          "Mathematics"
+        ],
+        "semester": "Fall",
+        "year": 2005,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "9195",
+      "title": "Computational Cognitive Science",
+      "url": "https://ocw.mit.edu/courses/9-66j-computational-cognitive-science-fall-2004/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2004-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course is an introduction to computational theories of human cognition. Drawing on formal models from classic and contemporary artificial intelligence, students will explore fundamental issues in human knowledge representation, inductive learning and reasoning. What are the forms that our knowledge of the world takes? What are the inductive principles that allow us to acquire new knowledge from the interaction of prior knowledge with observed data? What kinds of data must be available to human learners, and what kinds of innate knowledge (if any) must they have?",
+      "lang": "en",
+      "authors": [
+        "Prof. Joshua Tenenbaum"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Science",
+        "Systems Engineering",
+        "Cognitive Science",
+        "Computational Science and Engineering",
+        "Brain and Cognitive Sciences",
+        "Electrical Engineering and Computer Science",
+        "Lecture Notes"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "9.66J",
+        "department": [
+          "Brain and Cognitive Sciences",
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Fall",
+        "year": 2004,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "10274",
+      "title": "Introduction to Computer Science and Programming",
+      "url": "https://ocw.mit.edu/courses/6-00sc-introduction-to-computer-science-and-programming-spring-2011/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2011-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "6.00SC Intro to CS and Programming has been retired from OCW. You can access the archived course on {{% resource_link \"302bf23a-1209-419a-8c74-48b2573e440a\" \"DSpace – MIT’s digital repository\" %}}. Please see the list of {{% resource_link \"9f6e3e3c-0bda-4f8f-9d7c-9db2dd1cf179\" \"introductory programming courses\" %}} and other programming courses from recent years.",
+      "lang": "en",
+      "authors": [
+        "Prof. John Guttag"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Electrical Engineering and Computer Science"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.00SC",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Spring",
+        "year": 2011,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "11501",
+      "title": "A Gentle Introduction to Programming Using Python",
+      "url": "https://ocw.mit.edu/courses/6-189-a-gentle-introduction-to-programming-using-python-january-iap-2008/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2008-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course will provide a gentle introduction to programming using Python™ for highly motivated students with little or no prior experience in programming computers. The course will focus on planning and organizing programs, as well as the grammar of the Python programming language. Lectures will be interactive featuring in-class exercises with lots of support from the course staff. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month.",
+      "lang": "en",
+      "authors": [
+        "Mihir Kedia",
+        "Aseem Kishore"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Software Design and Engineering",
+        "Programming Languages",
+        "Electrical Engineering and Computer Science",
+        "Lecture Notes",
+        "Projects",
+        "Programming Assignments with Examples",
+        "Problem Sets",
+        "Problem Set Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.189",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "January IAP",
+        "year": 2008,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "7740",
+      "title": "A Gentle Introduction to Programming Using Python",
+      "url": "https://ocw.mit.edu/courses/6-189-a-gentle-introduction-to-programming-using-python-january-iap-2011/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2011-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course will provide a gentle, yet intense, introduction to programming using Python for highly motivated students with little or no prior experience in programming. The course will focus on planning and organizing programs, as well as the grammar of the Python programming language. The course is designed to help prepare students for [_6.01 Introduction to EECS I_](/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/). 6.01 assumes some knowledge of Python upon entering; the course material for 6.189 has been specially designed to make sure that concepts important to 6.01 are covered. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month.",
+      "lang": "en",
+      "authors": [
+        "Sarina Canelake"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Software Design and Engineering",
+        "Programming Languages",
+        "Electrical Engineering and Computer Science",
+        "Lecture Notes",
+        "Programming Assignments"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.189",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "January IAP",
+        "year": 2011,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "8894",
+      "title": "Introduction to Computer Science and Programming in Python",
+      "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2016-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "_6.0001 Introduction to Computer Science and Programming in Python_ is intended for students with little or no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems and to help students, regardless of their major, feel justifiably confident of their ability to write small programs that allow them to accomplish useful goals. The class uses the Python 3.5 programming language.",
+      "lang": "en",
+      "authors": [
+        "Dr. Ana Bell",
+        "Prof. Eric Grimson",
+        "Prof. John Guttag"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Programming Languages",
+        "Algorithms and Data Structures",
+        "Electrical Engineering and Computer Science",
+        "Problem Sets",
+        "Lecture Notes",
+        "Lecture Videos",
+        "Programming Assignments with Examples"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.0001",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Fall",
+        "year": 2016,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "13043",
+      "title": "Introduction to CS and Programming using Python",
+      "url": "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2022-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This subject is aimed at students with little to no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems. It also aims to help students, regardless of their major, feel justifiably confident in their ability to write simple programs that allow them to accomplish useful goals. The class will use the Python 3 programming language.",
+      "lang": "en",
+      "authors": [
+        "Dr. Ana Bell"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Programming Languages",
+        "Electrical Engineering and Computer Science",
+        "Lecture Videos",
+        "Lecture Notes",
+        "Problem Sets",
+        "Programming Assignments with Examples",
+        "Readings",
+        "Problem-solving Notes",
+        "Podcasts"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.100L",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Fall",
+        "year": 2022,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "8179",
+      "title": "Introduction to Computational Thinking and Data Science",
+      "url": "https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2016-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "6.0002 is the continuation of _[6.0001 Introduction to Computer Science and Programming in Python](/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/)_ and is intended for students with little or no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems and to help students, regardless of their major, feel justifiably confident of their ability to write small programs that allow them to accomplish useful goals. The class uses the Python 3.5 programming language.",
+      "lang": "en",
+      "authors": [
+        "Dr. Ana Bell",
+        "Prof. Eric Grimson",
+        "Prof. John Guttag"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Mathematics",
+        "Probability and Statistics",
+        "Electrical Engineering and Computer Science",
+        "Lecture Videos",
+        "Problem Sets",
+        "Lecture Notes",
+        "Programming Assignments"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.0002",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Fall",
+        "year": 2016,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "9622",
+      "title": "Pervasive Human Centric Computing (SMA 5508)",
+      "url": "https://ocw.mit.edu/courses/6-883-pervasive-human-centric-computing-sma-5508-spring-2006/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2006-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course is broad, covering a wide range of topics that have to do with the post-pc era of computing. It is a hands-on project course that also includes some foundational subjects. Students will program iPAQ handheld computers, cell phones (series 60 phones), speech processing, vision, Cricket location systems, GPS, and more. Most of the programming will be using Python®, but Python® can be learned and mastered during the course. This course was also taught as part of the Singapore-MIT Alliance (SMA) programme as course number SMA 5508 (Pervasive Computing).",
+      "lang": "en",
+      "authors": [
+        "Dr. Larry Rudolph"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Programming Languages",
+        "Theory of Computation",
+        "Human-Computer Interfaces",
+        "Electrical Engineering and Computer Science",
+        "Exams",
+        "Lecture Notes",
+        "Problem Sets"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.883",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Spring",
+        "year": 2006,
+        "level": [
+          "Graduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "8950",
+      "title": "Fundamentals of Computational Media Design",
+      "url": "https://ocw.mit.edu/courses/mas-110-fundamentals-of-computational-media-design-fall-2008/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2008-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This class covers the history of 20th century art and design from the perspective of the technologist. Methods for visual analysis, oral critique, and digital expression are introduced. Class projects this term use the OLPC XO (One Laptop Per Child) laptop, Csound and Python software.",
+      "lang": "en",
+      "authors": [
+        "Dr. V. Michael Bove",
+        "Dr. Henry Holtzman",
+        "Prof. David Small",
+        "Prof. Barry Vercoe"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Visual Arts",
+        "Media Studies",
+        "Fine Arts",
+        "Art History",
+        "Digital Media",
+        "Graphic Design",
+        "Media Arts and Sciences",
+        "Problem Sets",
+        "Programming Assignments",
+        "Presentation Assignments",
+        "Written Assignments"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "MAS.110",
+        "department": [
+          "Media Arts and Sciences"
+        ],
+        "semester": "Fall",
+        "year": 2008,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "8124",
+      "title": "Advanced Data Structures",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2012-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Data structures play a central role in modern computer science. You interact with data structures even more often than with algorithms (think Google, your mail server, and even your network routers). In addition, data structures are essential building blocks in obtaining efficient algorithms. This course covers major results and current directions of research in data structure. Acknowledgments --------------- Thanks to videographers Martin Demaine and Justin Zhang.",
+      "lang": "en",
+      "authors": [
+        "Prof. Erik Demaine"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Algorithms and Data Structures",
+        "Electrical Engineering and Computer Science",
+        "Lecture Videos",
+        "Lecture Notes",
+        "Instructor Insights",
+        "Problem Sets",
+        "Problem Set Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.851",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Spring",
+        "year": 2012,
+        "level": [
+          "Graduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "11925",
+      "title": "Structure of Materials",
+      "url": "https://ocw.mit.edu/courses/3-012sx-structure-of-materials-spring-2019/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2019-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Structure—or the arrangement of materials’ internal components—determines virtually everything about a material: its properties, its potential applications, and its performance within those applications. This three-part course explores the structure of a wide variety of materials with current-day engineering applications. Taken together, the three modules provide similar content to MIT’s sophomore-level materials structure curriculum. Part 1 of the course introduces amorphous materials and explores glasses and polymers, the factors that influence their structure, and how materials scientists measure and describe the structure of these materials. Then we discuss what it means for a material to be crystalline, how we describe periodic arrangement of atoms in a crystal, and how we can determine the structure of crystals through x-ray diffraction. Parts 2 and 3 explore the structure of materials in further depth. This course was organized as a three-part series on {{% resource_link \"cd0cc50a-db56-46b3-9827-354adef40117\" \"MITx\" %}} by MIT’s Department of Materials Science and Engineering and is now archived on the {{% resource_link \"e42b2534-d457-4f66-a3c2-dfb7d2186c82\" \"Open Learning Library\" %}}, which is free to use. You have the option to sign up and enroll in each module if you want to track your progress, or you can view and use all the materials without enrolling.",
+      "lang": "en",
+      "authors": [
+        "Prof. Silvija Gradecak"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Materials Science and Engineering",
+        "Lecture Videos",
+        "Exams",
+        "Exam Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "3.012Sx",
+        "department": [
+          "Materials Science and Engineering"
+        ],
+        "semester": "Spring",
+        "year": 2019,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "9146",
+      "title": "Data Management",
+      "url": "https://ocw.mit.edu/courses/res-str-002-data-management-spring-2016/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "入门",
+      "published_at": "2016-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "The MIT Libraries Data Management Group hosts a set of workshops during IAP ![](/images/educator/icon-question-iap.png) and throughout the year to assist MIT faculty and researchers with data set control, maintenance, and sharing. This resource contains a selection of presentations from those workshops. Topics include an introduction to data management, details on data sharing and storage, data management using the {{% resource_link \"2aaae8a9-1de5-4de1-af61-98e3d83bc2f1\" \"DMPTool\" %}}, file organization, version control, and an overview of the open data requirements of various funding sources.",
+      "lang": "en",
+      "authors": [
+        "MIT Libraries Data Management"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Business",
+        "Information Technology",
+        "Project Management"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "RES.STR-002",
+        "department": [],
+        "semester": "Spring",
+        "year": 2016,
+        "level": [
+          "Non-Credit"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "11816",
+      "title": "Computation Structures",
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2009-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "6.004 offers an introduction to the engineering of digital systems. Starting with MOS transistors, the course develops a series of building blocks — logic gates, combinational and sequential circuits, finite-state machines, computers and finally complete systems. Both hardware and software mechanisms are explored through a series of design examples. 6.004 is required material for any EECS undergraduate who wants to understand (and ultimately design) digital systems. A good grasp of the material is essential for later courses in digital design, computer architecture and systems. The problem sets and lab exercises are intended to give students \"hands-on\" experience in designing digital systems; each student completes a gate-level design for a reduced instruction set computer (RISC) processor during the semester.",
+      "lang": "en",
+      "authors": [
+        "Prof. Steve Ward"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Mathematics",
+        "Electrical Engineering",
+        "Computation",
+        "Computer Design and Engineering",
+        "Digital Systems",
+        "Electrical Engineering and Computer Science",
+        "Lecture Notes",
+        "Problem Sets",
+        "Problem Set Solutions",
+        "Exams",
+        "Exam Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.004",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Spring",
+        "year": 2009,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "9709",
+      "title": "Structural Geology",
+      "url": "https://ocw.mit.edu/courses/12-113-structural-geology-fall-2005/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2005-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Structural geology is the study of processes and products of rock deformation. This course introduces the techniques of structural geology through a survey of the mechanics of rock deformation, a survey of the features and geometries of faults and folds, and techniques of strain analysis. Regional structural geology and tectonics are introduced. Class lectures are supplemented by lab exercises and demonstrations as well as field trips to local outcrops.",
+      "lang": "en",
+      "authors": [
+        "Prof. B. Clark Burchfiel",
+        "Christopher Studnicki-Gizbert"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Science",
+        "Earth Science",
+        "Geophysics",
+        "Geology",
+        "Earth, Atmospheric, and Planetary Sciences",
+        "Lecture Notes",
+        "Activity Assignments with Examples"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "12.113",
+        "department": [
+          "Earth, Atmospheric, and Planetary Sciences"
+        ],
+        "semester": "Fall",
+        "year": 2005,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "9910",
+      "title": "Structural Mechanics",
+      "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2002-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Applies solid mechanics to analysis of high-technology structures. Structural design considerations. Review of three-dimensional elasticity theory; stress, strain, anisotropic materials, and heating effects. Two-dimensional plane stress and plane strain problems. Torsion theory for arbitrary sections. Bending of unsymmetrical section and mixed material beams. Bending, shear, and torsion of thin-wall shell beams. Buckling of columns and stability phenomena. Introduction to structural dynamics. Exercises in the design of general and aerospace structures.",
+      "lang": "en",
+      "authors": [
+        "Prof. Paul A. Lagace"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Mechanical Engineering",
+        "Solid Mechanics",
+        "Structural Mechanics",
+        "Aerospace Engineering",
+        "Aeronautics and Astronautics",
+        "Lecture Notes",
+        "Problem Sets"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "16.20",
+        "department": [
+          "Aeronautics and Astronautics"
+        ],
+        "semester": "Fall",
+        "year": 2002,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "8389",
+      "title": "Computation Structures",
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2017-01-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course introduces architecture of digital systems, emphasizing structural principles common to a wide range of technologies. It covers the topics including multilevel implementation strategies, definition of new primitives (e.g., gates, instructions, procedures, processes) and their mechanization using lower-level elements. It also includes analysis of potential concurrency, precedence constraints and performance measures, pipelined and multidimensional systems, instruction set design issues and architectural support for contemporary software structures.",
+      "lang": "en",
+      "authors": [
+        "Chris Terman"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Computer Science",
+        "Electrical Engineering",
+        "Computer Design and Engineering",
+        "Digital Systems",
+        "Electrical Engineering and Computer Science",
+        "Lecture Videos",
+        "Programming Assignments with Examples",
+        "Lecture Notes",
+        "Instructor Insights",
+        "Podcasts"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "6.004",
+        "department": [
+          "Electrical Engineering and Computer Science"
+        ],
+        "semester": "Spring",
+        "year": 2017,
+        "level": [
+          "Undergraduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "8815",
+      "title": "Structural Mechanics",
+      "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2013-09-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "This course covers the fundamental concepts of structural mechanics with applications to marine, civil, and mechanical structures. Topics include analysis of small deflections of beams, moderately large deflections of beams, columns, cables, and shafts; elastic and plastic buckling of columns, thin walled sections and plates; exact and approximate methods; energy methods; principle of virtual work; introduction to failure analysis of structures. We will include examples from civil, mechanical, offshore, and ship structures such as the collision and grounding of ships.",
+      "lang": "en",
+      "authors": [
+        "Prof. Tomasz Wierzbicki"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Engineering",
+        "Mechanical Engineering",
+        "Solid Mechanics",
+        "Mechanical Design",
+        "Civil and Environmental Engineering",
+        "Lecture Notes",
+        "Instructor Insights",
+        "Problem Sets",
+        "Problem Set Solutions",
+        "Exams",
+        "Exam Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "2.080J",
+        "department": [
+          "Mechanical Engineering",
+          "Civil and Environmental Engineering"
+        ],
+        "semester": "Fall",
+        "year": 2013,
+        "level": [
+          "Graduate"
+        ]
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "mit_ocw",
+      "source_id": "9202",
+      "title": "Communicating With Data",
+      "url": "https://ocw.mit.edu/courses/15-063-communicating-with-data-summer-2003/",
+      "kind": "course",
+      "resource_type": "course",
+      "difficulty": "进阶",
+      "published_at": "2003-06-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Communicating With Data has a distinctive structure and content, combining fundamental quantitative techniques of using data to make informed management decisions with illustrations of how real decision makers, even highly trained professionals, fall prey to errors and biases in their understanding. We present the fundamental concepts underlying the quantitative techniques as a way of thinking, not just a way of calculating, in order to enhance decision-making skills. Rather than survey all of the techniques of management science, we stress those fundamental concepts and tools that we believe are most important for the practical analysis of management decisions, presenting the material as much as possible in the context of realistic business situations from a variety of settings. Exercises and examples drawn from marketing, finance, operations management, strategy, and other management functions.",
+      "lang": "en",
+      "authors": [
+        "Prof. John Carroll"
+      ],
+      "venue": "MIT OpenCourseWare",
+      "doi": null,
+      "tags": [
+        "Communication",
+        "Engineering",
+        "Computer Science",
+        "Management",
+        "Social Science",
+        "Business",
+        "Data Mining",
+        "Sloan School of Management",
+        "Lecture Notes",
+        "Problem Sets",
+        "Problem Set Solutions"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "course_number": "15.063",
+        "department": [
+          "Sloan School of Management"
+        ],
+        "semester": "Summer",
+        "year": 2003,
+        "level": [
+          "Graduate"
+        ]
+      },
+      "fetched_at": null
+    }
+  ]
+}

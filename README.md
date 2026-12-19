@@ -1,265 +1,299 @@
-# 邮知源 · 开发手册
+# 邮知源 · YouZhiYuan
 
-面向学习与科研的可溯源多源资源检索与评估平台
-
-> 这份文档写给两个人看：项目负责人和队员。目标是"照着做就行"，不需要额外查资料。
-> 术语第一次出现时都附了白话解释，看不懂的地方直接跳过后面还会再提。
+> 一个可溯源的多源资源检索与评估平台
 >
-> **开工前先看 [HANDBOOK.md](./HANDBOOK.md)**：那里是逐阶段的操作步骤，含命令、代码骨架和验收清单。本文件讲"选什么、为什么"，手册讲"怎么做"。
+> 北京邮电大学 2026 年雏雁计划项目 · 刘佳东、田久康
 >
-> **环境**：开发和部署统一在 Linux 下进行（Ubuntu 22.04/24.04 LTS，本地装或 WSL2 都行），所有命令按 bash 写；装环境与逐阶段操作见手册第一节。
+> 当前版本：**v0.8.0**（2026-12-19） · [更新日志](CHANGELOG.md) · [v0.8.0 版本说明](docs/releases/v0.8.0.md)
 >
-> **每天怎么开始、怎么收工**：[DAILY.md](./DAILY.md) 一页纸，开工三件事、收工三件事。
+> GitHub：<https://github.com/WLE-SAP/YouZhiYuan-A-Traceable-Multi-source-Resource-Retrieval-and-Assessment-Platform>
 
----
+邮知源把公开的课程、竞赛与文献资源收进一个检索入口：同一条资料在多个平台出现时合并成一个**版本族**，每条结果按**来源权威、时效、完整度、可得性**四个维度给出可解释的评分与说明，并始终保留回到原文的链接。
 
-## 0. 先明确三件事
+系统只索引公开接口与公开页面上的元数据和摘要，不登录、不付费、不转存全文，也不判断内容本身的真伪。
 
-**做什么**：把多个平台的公开资料收进一个入口，用户搜一次就能看到跨平台结果；每条结果标明来源、新旧、要不要登录、靠不靠谱，并且都能点回原网页。
+## 当前交付状态
 
-**不做什么**：
-- 不做全网搜索引擎（打不过，也没必要）
-- 不抓需要登录的内容、不抓付费数据库、不转存全文
-- 不判断内容真假（做不到），只判断来源可靠不可靠、内容是不是过时
+本机项目根目录为 `C:\Users\Administrator\Documents\docs\邮知源`。日常开发、测试、停服务和发布版本的完整步骤见 [DAILY.md](DAILY.md)。
 
-**半年后要交什么**：一个能打开的网页 + 一份能跑的代码仓库 + 一份技术报告 + 一段演示视频。
+**已经完成并可运行：**
 
----
+- 9 个公开数据源适配器：OpenAlex、arXiv、Crossref、DOAJ、GitHub、Codeforces、Devpost、MIT OpenCourseWare、Wikiversity
+- 统一资源模型、标题归一化、SimHash 指纹、向量相似度与版本族合并
+- 四维可信度评分、人话说明、融合排序、场景模板与消融/校准脚本
+- FastAPI 检索接口、详情、引用导出、事件埋点、来源档案与管理采集接口
+- Next.js 检索页、详情页、数据源页、方法与边界页
+- 离线演示快照（254 条公开元数据，合并为 244 个版本族）、一键启动、Docker Compose 配置
+- 34 项后端测试，覆盖归一化、去重、评分、引用、缓存、robots、适配器解析、检索与事件接口
+- GitHub Actions CI 工作流（后端测试 + 前端类型检查与构建）
+- 9 份源接入档案、PDF 项目申请书；开发计划手册见根目录 `HANDBOOK.md`，归档材料见 `docs/reference/`
 
-## 1. 技术栈（单独一栏，含"为什么"和"不会时的退路"）
+**尚未替团队完成、需要真实人力的研究任务：**
 
-### 1.1 后端与数据
+- 5 万条以上正式索引：需要实际运行采集任务并评估存储/限流；当前仓库提供命令和可扩展适配器
+- 200 条**人工**标注与交叉复核：模板已生成在 `docs/label-set/sample-200.csv`
+- 100 份问卷与 50 人内测：已提供内测方案与问卷模板，尚未取得真实用户数据
+- 3–5 分钟演示视频与最终答辩材料
+- 基于人工标签的最终权重校准、对比实验与报告定稿
 
-| 组件 | 用它干什么（白话） | 为什么选它 | 实在搞不定时的替代 |
-|---|---|---|---|
-| Python 3.12 | 主要开发语言 | 采集、打分、接口都用它，一套语言到底 | 无（不建议换） |
-| FastAPI | 写后台接口的框架，负责把数据给到网页 | 自动生成接口文档，答辩时直接打开给人看 | Flask（更简单但文档要自己写） |
-| SQLAlchemy 2.0 | 让代码用"对象"的方式操作数据库，不用手写 SQL | 表结构改动方便，出错少 | 直接写 SQL（前期快，后期乱） |
-| Alembic | 记录数据库表结构的每次改动 | 换电脑、换服务器时能一键还原表结构 | 手工导 SQL 文件 |
-| PostgreSQL 16 | 主数据库，存所有资源条目 | 免费、稳定，还能装向量插件 | MySQL（功能少一截） |
-| pgvector | 给数据库加的插件，能存"语义向量"，用来找意思相近的资料 | 不用额外部署一套向量库，省一台机器 | 只在内存里算，不落库（数据量大就卡） |
-| Redis | 临时缓存 + 记录"这个站这分钟抓了几次" | 让重复查询变快，也用来控制抓取频率 | 用 Python 字典凑合（重启就丢） |
+仓库中的 `demo_silver_labels.csv` 是脚本生成的“银标准”标签，**仅用于验证评测流水线**，不是人工标注，不能作为人工实验结论。详细说明见 [docs/label-set/README.md](docs/label-set/README.md) 与 [docs/reports/evaluation-report.md](docs/reports/evaluation-report.md)。
 
-### 1.2 采集与处理
+## 五分钟跑起来（不需要 Docker）
 
-| 组件 | 用它干什么（白话） | 为什么选它 | 替代 |
-|---|---|---|---|
-| httpx | 发网络请求、把网页或接口数据拿回来 | 支持"同时发很多请求"，速度快 | requests（简单但慢） |
-| tenacity | 请求失败时自动重试，别一次失败就崩 | 几行代码搞定重试策略 | 自己写 for 循环 |
-| APScheduler | 定时任务，比如每天凌晨自动更新数据 | 不用额外装队列系统 | 系统自带的 cron / systemd timer |
-| robotparser | 读取网站的 robots.txt，判断这个页面允不允许抓 | Python 自带，合规底线 | 无 |
-| Playwright | 模拟真实浏览器打开页面（只给必须靠 JS 渲染的站用） | 有些站不给接口只能这么抓 | 直接放弃这个源（推荐） |
-| rapidfuzz | 判断两个标题"是不是同一份资料"（模糊匹配） | 比手写字符串比较准得多 | difflib（慢） |
-| simhash | 给一段文字算"指纹"，指纹一样基本就是同一份 | 判断重复极快，适合海量数据 | 只靠标题比对（漏得多） |
-| sentence-transformers + bge-small-zh | 把文字变成向量，用来判断"意思相近但说法不同" | 中文小模型，普通笔记本 CPU 能跑 | 只用指纹去重（合并率会降） |
-| Pydantic | 定义"一条资源长什么样"，顺便自动检查数据合不合规 | 脏数据进不来，后期少踩坑 | 手写校验函数 |
+环境要求：Python 3.12、Node.js 20+、pnpm（或 npm）。默认使用 SQLite，首次启动会自动建表并载入演示快照。
 
-### 1.3 前端
+### 1. 启动后端
 
-| 组件 | 用它干什么（白话） | 为什么选它 | 替代 |
-|---|---|---|---|
-| Node.js 20 LTS | 跑 Next.js 的运行时 | Next.js 15 要求 ≥18.18；Ubuntu 22.04 自带的 12.22.9 连 npm 都没有，前端一步都跑不动 | 用 nvm 装 20（见手册），别用 apt |
-| Next.js | 网页框架，页面和接口能写在一个项目里 | 一个人就能从前到后串起来，部署简单 | Vue + Vite（要另配后端联调） |
-| TypeScript | 带类型检查的 JavaScript，写错了当场提示 | 减少低级错误 | 纯 JavaScript |
-| Tailwind CSS | 用类名直接写样式，不用另写 CSS 文件 | 改样式快，两个人不容易冲突 | 原生 CSS |
-| shadcn/ui | 现成的按钮、卡片、弹窗组件 | 不用从零画界面，省一周 | 自己写（时间不够别试） |
-| Recharts | 画图表，用来展示可信度的四个维度 | 配置简单，够用 | ECharts（功能多但重） |
+```powershell
+cd backend
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
 
-### 1.4 部署与工具
+看到 `Uvicorn running on http://127.0.0.1:8000` 即成功。打开：
 
-| 组件 | 用它干什么（白话） | 为什么选它 | 替代 |
-|---|---|---|---|
-| Docker Compose | 把数据库、后台、网页打包，一条命令全启动 | 换机器不用重新配环境，答辩救命 | 手动一个个装（容易崩） |
-| Caddy | 自动申请 HTTPS 证书，网址前面显示小锁 | 零配置，比 Nginx 省事 | Nginx + certbot |
-| GitHub Actions | 每次提交代码自动跑检查 | 提前发现低级错误 | 手动跑 |
-| VS Code | 写代码、断点调试、连服务器远程开发 | 免费、扩展全，Python 和前端一套编辑器搞定 | PyCharm（只擅长 Python，前端还得换工具） |
-| Git + 分支规范 | 两人改代码不互相覆盖 | 必须用，别用网盘传代码 | 无 |
-| 大模型 API（按量付费） | 给结果写一句话摘要、判断资料用途 | 成本几块钱，效果好 | 本地 ollama 跑小模型（断网兜底） |
+- 接口文档：<http://127.0.0.1:8000/docs>
+- 健康检查：<http://127.0.0.1:8000/api/health>
 
-> 部署目标统一是 Linux 服务器（Ubuntu LTS 镜像）：本地也用 Linux 或 WSL2，和线上保持一致，免得换行符、路径分隔符、文件权限这些东西在答辩前夜出问题。
+> PowerShell 提示禁止运行脚本时，先执行一次：
+> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
 
----
+### VS Code 工作区（仓库已配置）
 
-## 2. 开发计划（按月份，每阶段都写清"干什么、难在哪、什么算做完"）
+用 VS Code 打开仓库根目录即可。`.vscode/` 已经提供：
 
-### 阶段 0 ｜ 2026 年 11 月：把空壳搭起来
+- `extensions.json`：推荐安装 Python、Pylance、Ruff、ESLint、Prettier、Tailwind CSS、
+  Docker、WSL、Dev Containers、YAML、SQLite Viewer、Even Better TOML、REST Client 等扩展；
+- `settings.json`：默认 Python 解释器指向 `backend/.venv`，配置 Pytest 发现路径、ESLint 工作目录、
+  Tailwind 语言支持和 Compose 的 YAML 校验；
+- `launch.json`：可调试 FastAPI（`uvicorn --reload`）、pytest，以及用 Edge 打开前端；
+- `tasks.json`：可运行后端开发/测试/导入快照、前端开发/类型检查/构建，以及 Docker 启停和日志任务。
 
-**要干的事**
-1. 建仓库，定分支规则（主分支只放能跑的版本）
-2. 用 Docker Compose 把数据库和缓存启动起来（本地 Linux 或 WSL2）
-3. 定义"一条资源"有哪些字段（标题、来源、类型、时间、要不要登录、链接等）
-4. 挑两个最容易的源接上，把数据存进数据库
-   - 建议先接 OpenAlex 和 arXiv，这两个是纯数据接口，不用解析网页
-5. 把 VS Code 工作区配好：解释器指向 `backend/.venv`、按 F5 能调试、`.vscode/` 里的配置提交进仓库
+常用入口：`Ctrl+Shift+P` → **Tasks: Run Task**；`F5` → 选择 **Backend: FastAPI** 或
+**Full stack: backend + frontend (Edge)**。首次打开项目时 VS Code 会提示安装推荐扩展。
+根目录还提供了 [api-examples.http](api-examples.http)，安装 REST Client 扩展后可直接点击
+请求示例，在编辑器中调试检索、详情、引用、事件和管理接口。
 
-**难在哪**：第一个源最慢，环境配置会卡一两天，属正常（Node 版本、Docker 权限、Python 解释器这三样最容易卡）。第二个源开始就是复制粘贴改字段。
+### 2. 启动前端
 
-**做完的标志**：一条命令启动整套服务；能抓到 2 个源共 100 条以上数据并在页面上看到列表；在 VS Code 里能打断点调试。
+另开一个终端：
 
-**用到的技术**：FastAPI、SQLAlchemy、Alembic、httpx、Docker Compose、VS Code（调试与工作区配置）
+```powershell
+cd frontend
+pnpm install
+pnpm dev
+```
 
----
+打开 <http://127.0.0.1:3000>。前端默认把 `/api/*` 代理到 `http://127.0.0.1:8000`（由 `next.config.mjs` 的 rewrite 控制）。
 
-### 阶段 1 ｜ 2026 年 12 月：把"抓取"做稳、做合规
+### 3. 验证
 
-**要干的事**
-1. 把源扩到 8 个（课程类、竞赛类、文献类各至少 2 个）
-2. 每个源写一个独立的小文件（适配器），负责"这个站怎么取数据、字段怎么对应"
-3. 加三样保护：限速（别把人家服务器打崩）、缓存（同样的请求别重复发）、失败重试
-4. 给每个源写一份"接入档案"：授权方式、能拿到哪些字段、挂了怎么办
-5. 做一次"失效演练"：故意关掉一个源，看整体是否照常
+```powershell
+# 后端（另开终端；无需激活虚拟环境时可使用 .venv\Scripts\python.exe）
+cd backend
+pytest
 
-**难在哪**：每个源的字段名和结构都不一样，要一个个对；判断哪些站能抓、抓到什么程度，要查条款，这块最花心思也最容易被评审问。
+# 命令行查看索引概览
+python -m app.cli stats
 
-**做完的标志**：8 份接入档案齐了；任意一个源挂掉，其他功能不受影响。
+# 未使用 Docker 时，用实时接口采集一个源（会遵守限速与缓存）
+python -m app.cli ingest --source openalex --query "information retrieval" --limit 10
+```
 
-**用到的技术**：httpx、tenacity、robotparser、APScheduler、Redis、loguru（日志）
+## 用 Docker Compose 一键启动
 
----
-
-### 阶段 2 ｜ 2027 年 1 月：把"同一份资料的不同版本"合成一条
-
-**要干的事**
-1. 把 8 个源的不同字段统一成一套（有的站叫 title，有的叫 name，最后都变成"标题"）
-2. 去重分两步：先比标题相似度，再比内容指纹，两层都拦一遍
-3. 用向量找"意思一样但说法不同"的资料，合成一个版本族（同一份资料的多个来源/版本）
-4. 建搜索接口：输入关键词 + 筛选条件，返回合并后的结果
-
-**难在哪**：中文标题差异极大（带不带年份、带不带副标题、繁简、全半角），要反复调阈值；向量模型在 CPU 上算得慢，先拿 1000 条测速再决定批量大小。
-
-**做完的标志**：入库 5 万条以上；抽 200 条人工核对，重复合并的准确率不低于 60%。
-
-**用到的技术**：Pydantic、rapidfuzz、simhash、sentence-transformers、pgvector
-
----
-
-### 阶段 3 ｜ 2027 年 2 月：给每条结果打分并说明理由
-
-**要干的事**
-1. 四个维度分别打分：来源权威性、时效（多新）、内容完整度、能不能直接拿到
-2. 确定四个维度的权重——**不是拍脑袋，用标注样本倒推**
-3. 把相关性和可信度融合成最终排序
-4. 给每条结果生成一句人话说明，例如"来源为机构官方文档，更新于 2025 年 9 月"
-5. 建 200 条标注样本（好资料 / 过时资料 / 低质拼凑各若干）
-6. 做对比实验：纯相关性排序 vs 融合排序，看提升多少；再逐个去掉维度，看谁贡献大
-
-**难在哪**：标注最耗人力，两人分摊也要一周；说明文字要像人说话，不能写成"维度 A 权重 0.35"这种。
-
-**做完的标志**：前 10 条结果里优质资料的比例，比纯相关性排序高 15% 以上；有一张消融表（去掉某维度后指标掉多少）。
-
-**用到的技术**：纯 Python 打分模块、配置化权重（写成配置文件，方便调）、评测脚本
-
----
-
-### 阶段 4 ｜ 2027 年 3 月：做成能给人用的网页
-
-**要干的事**
-1. 检索页：搜索框、筛选器、结果列表
-2. 结果卡片：标题、来源、时间、四维可信度条、一句说明、一个"回到原文"按钮
-3. 三个场景模板（课程复习 / 竞赛备赛 / 入门科研），点一下自动带好筛选条件
-4. 内测 50 人，记录两件事：完成一次检索花了多久、结果能不能用
-5. 埋点统计，把上面两个数字自动记下来
-
-**难在哪**：前端工作量是全程最大的一块；内测要提前三天开始张罗人，别等系统完美了再找人。
-
-**做完的标志**：50 人完成内测；95% 的请求在 2 秒内返回；满意度 4 分以上（5 分制）。
-
-**用到的技术**：Next.js、Tailwind、shadcn/ui、Recharts、自建 events 表
-
----
-
-### 阶段 5 ｜ 2027 年 4 月：收尾
-
-**要干的事**
-1. 性能优化：加缓存、调索引，把慢查询干掉
-2. 加"导出引用"功能（一键复制 GB/T 7714 格式），这是学术场景的加分项
-3. 写技术报告（1.5 万字以上）、内测报告、演示脚本
-4. 录演示视频
-5. 清理代码、补关键测试、把仓库整理成别人能跑起来的样子
-
-**难在哪**：写报告最耗时间，**别拖到最后一周**，3 月就开始攒素材。
-
-**做完的标志**：仓库一条命令能跑起来；报告交稿；视频能用。
-
-**用到的技术**：Caddy、GitHub Actions、pytest
-
----
-
-## 3. 时间不够时，按这个顺序砍
-
-从下往上砍，砍前面几项对成果影响最小：
-
-1. 不要 Playwright 浏览器渲染，只接纯数据接口的源 → 省 2 周
-2. 不做独立的搜索引擎组件，只用数据库自带全文检索 → 省 1 周
-3. 不做向量聚类，只留标题比对 + 指纹 → 省 1 周（合并率从 60% 降到 45%，报告里指标要同步改）
-4. 不做大模型摘要，改成从原文抽句子 → 省 3 天（演示效果会差，建议保留）
-
-**不能砍的三样**：来源回溯按钮、可信度说明文字、内测数据。这三样是评审眼里的"你确实做出来了"。
-
----
-
-## 4. 两个人怎么分
-
-| 谁 | 主要管什么 | 每周投入 |
-|---|---|---|
-| 刘佳东 | 数据模型、检索接口、可信度打分与排序、评测脚本、报告主体 | 10 小时 |
-| 队员 | 各源适配器、合规校验、前端全部页面、内测组织、文档与视频 | 10 小时 |
-
-交叉规则：每个模块都有主责人和复核人，关键代码与文档同步更新，任何一人缺席一周不影响进度。
-
----
-
-## 5. 每周怎么运转
-
-- **周一**：花 10 分钟定这周三个目标，写进仓库的 issue
-- **周三**：碰一次，只回答"卡在哪"
-- **周五**：留 1 小时，把本周的坑和结论写进文档（不然 4 月写报告全靠回忆）
-- **两周**：产出一个能打开看的版本，哪怕功能不完整
-
----
-
-## 6. 花多少钱
-
-| 项目 | 金额 | 说明 |
-|---|---|---|
-| 云服务器 2 核 4G | 100–300 元/年 | 学生机够用，别买高配；镜像选 Ubuntu 22.04 LTS |
-| 域名 | 80 元/年 | 不买也行，用 IP 演示 |
-| 大模型接口 | 20–50 元 | 按量付费，只给摘要用 |
-| 合计 | 300 元以内 | 与《网站建设成本明细》口径一致 |
-
----
-
-## 7. 六个坑，别踩
-
-1. **别抓需要登录的内容、别抓付费数据库、别转存全文**。这是法律和平台条款红线，一旦出问题整个项目白做。只抓公开可见的元数据和摘要，全部跳回原站。
-2. **每个源都要有"挂了怎么办"**。演示当天某个站改版是常态，准备一份本地数据快照，断网也能演示。
-3. **别在 CPU 上跑大模型**。要么调接口，要么用有现成兜底的小模型，别自己训。
-4. **标注集要 2 月前动工**。这件事没法突击，攒到最后只能糊弄，而糊弄的评测数据评审一眼能看出来。
-5. **别用网盘传代码，也别一半人 Windows 一半人 Linux**。用 Git，两周一个版本，出问题能回滚；全队统一到 Linux（WSL2 也算），能省掉换行符 CRLF 和路径分隔符这两类没意义的故障。
-6. **别用 Ubuntu 自带的 Node**。`sudo apt install nodejs` 装出来是 12.22.9，连 `npm`/`npx` 都不带，而 Next.js 15 要 ≥18.18——前端第一天就会卡在这里。用 nvm 装 20，全局包也别 `sudo npm i -g`。
-
----
-
-## 8. 目录结构（照这个建，别乱放）
+```powershell
+cd deploy
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+docker compose up -d --build
+```
+
+- 网页：<http://127.0.0.1:3000>
+- 后端：<http://127.0.0.1:8000>
+- 后端会自动运行 Alembic 迁移并载入快照；PostgreSQL 与 Redis 由 Compose 提供。
+- Compose 为数据库、Redis、后端和前端配置健康检查；不设置自动重启策略，需要时手动启动容器。
+
+生产部署（需要先把 `deploy/Caddyfile` 中的域名改成自己的域名，并把域名解析到服务器）：
+
+```powershell
+cd deploy
+docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+```
+
+Caddy 会自动申请 HTTPS，并把 `/api/*`、`/docs*`、`/openapi.json` 转发到后端，其余请求转发到前端。
+
+> Windows 首次使用 Docker Desktop 需要启用 WSL 2 / 虚拟化功能，通常要重启一次电脑。
+> Docker Desktop 不设开机启动，需手动打开；等它显示 **Engine running** 后再执行上面的 Compose 命令。
+
+## 常用命令
+
+在 `backend/` 下执行：
+
+| 命令 | 用途 |
+|---|---|
+| `python -m app.cli init-db` | 创建数据库表（本地开发可省略，启动时自动建表） |
+| `python -m app.cli seed` | 重新导入 `app/data/snapshots/*.json`，幂等 |
+| `python -m app.cli stats` | 查看资源、版本族、各源数量 |
+| `python -m app.cli ingest --source all --query "machine learning" --limit 20` | 实时采集所有公开源；单源失败不影响其余源 |
+| `python -m app.cli ingest --source arxiv --query "..." --limit 20 --no-cache` | 跳过缓存，强制重新采集 |
+| `python -m app.cli snapshot --source openalex --query "..." --limit 10` | 单源抓取并保存 JSON 快照 |
+| `python scripts/build_snapshots.py` | 按内置查询计划重新构建全部演示快照 |
+| `python -m app.cli check-robots --url https://example.com/private` | 检查 URL 是否被 robots.txt 允许 |
+| `python scripts/make_labels.py` | 从当前主条目生成 200 条标注模板与银标准演示标签 |
+| `python scripts/evaluate.py --labels ../docs/label-set/demo_silver_labels.csv --report ../docs/reports/evaluation-report.md --calibrate` | 生成对比、消融与权重校准报告 |
+| `python scripts/render_source_docs.py` | 由唯一元数据源重新生成 `docs/sources/*.md` |
+
+示例：模拟一个源失联（用于阶段 1 的失效演练）：
+
+```powershell
+$env:DISABLED_SOURCES="arxiv"
+python -m app.cli ingest --source all --query "information retrieval" --limit 1 --no-cache
+Remove-Item Env:DISABLED_SOURCES
+```
+
+会看到 arXiv 被跳过，其他源照常入库；检索接口继续返回已有结果。演练记录见 [docs/reports/failure-drill.md](docs/reports/failure-drill.md)。
+
+## API 速查
+
+完整交互式文档在 `/docs`。核心接口：
+
+| 方法与路径 | 说明 |
+|---|---|
+| `GET /api/search`（兼容 `/search`） | 跨源检索；参数：`q`、`kind`、`source`、`need_login`、`has_fulltext`、`since_years`、`sort`、`scene`、`limit`、`offset` |
+| `GET /api/items/{id}` | 版本族主条目详情与全部来源链接 |
+| `GET /api/items/{id}/citation?style=gbt7714\|bibtex` | 导出引用 |
+| `GET /api/sources` | 数据源档案、字段、授权、限制、失效预案与当前数量 |
+| `GET /api/config` | 当前权重、阈值与融合参数 |
+| `GET /api/stats` | 索引、版本族、事件、平均点击位次等运行统计 |
+| `GET /api/scenes` | 三个场景模板 |
+| `POST /api/events` | 上报点击事件（查询、结果 ID、位次、停留时长） |
+| `GET /api/events/stats` | 点击统计 |
+| `POST /api/admin/ingest` | 管理采集，需 `X-Admin-Token`；`source=all` 时逐源隔离 |
+| `GET /api/admin/robots?url=...` | 管理检查 robots，需 `X-Admin-Token` |
+
+示例：
+
+```powershell
+Invoke-RestMethod "http://127.0.0.1:8000/api/search?q=信息检索&limit=5"
+Invoke-RestMethod "http://127.0.0.1:8000/api/search?scene=course_review&sort=hybrid"
+```
+
+管理员接口的默认令牌是 `youzhiyuan-dev`，**部署前必须在 `.env` 中修改**。
+
+## 排序和可信度
+
+默认可信度权重来自初始手册设置，可在 `backend/app/scoring/weights.json` 中调整：
 
 ```
-youzhiyuan/
-├── .vscode/                 编辑器配置：settings / launch / extensions，提交进仓库
-├── backend/                 后台服务
+trust = 0.35·authority + 0.25·freshness + 0.20·completeness + 0.20·availability
+final = 0.55·relevance + 0.45·trust
+```
+
+四个维度的含义：
+
+- **来源权威**：来源平台/主体在配置中的公开权威赋值（0–1），不是对单篇内容真伪的判断。
+- **时效**：按发布/更新时间分档：180 天内 1.0、365 天内 0.8、730 天内 0.5、1825 天内 0.25、更早 0.1；日期缺失 0.3。
+- **完整度**：是否包含摘要、作者、出处、标签等元数据。
+- **可得性**：可直接获取全文 1.0，需登录 0.4，其余 0.6。
+
+排序支持 `hybrid`（默认）、`relevance`、`trust`、`newest`；场景模板包括课程复习、竞赛备赛、入门科研。
+
+## 版本族与去重
+
+- 同一类别内才合并；不同类别（课程/竞赛/文献）绝不合并。
+- 标题先做全半角、繁简（可选 OpenCC）、噪声后缀等归一化。
+- 第一层使用标题字符相似度（默认 ≥95）；标题中的数字必须一致，避免把“Round 1142”与“Round 1143”合并。
+- 第二层使用 64 位 SimHash 指纹（汉明距离 ≤3）和语义向量（默认阈值 0.88）；只有在双方都有较长摘要、作者可对应时才启用内容信号，避免模板化摘要造成误合并。
+- 作者缺失时会收紧条件；DOI 相同优先合并。
+- 每个版本族自动选出“主条目”：官方源优先、有全文优先、无需登录优先、内容较新优先。
+- 合并只改变展示，不删除成员；详情页始终列出每个来源的独立链接。
+
+默认向量是确定性的 512 维哈希向量，离线可复现。安装 `sentence-transformers` 并配置 `EMBEDDING_BACKEND=sentence-transformers` 后可切换 `BAAI/bge-small-zh-v1.5`；模型不可用时自动回退到哈希向量。
+
+## 数据源
+
+| 类别 | 数据源 | 接入方式 |
+|---|---|---|
+| 文献 | OpenAlex | 官方 JSON API |
+| 文献 | arXiv | 官方 Atom API |
+| 文献 | Crossref | 官方 REST API |
+| 文献 | DOAJ | 官方开放获取 API |
+| 竞赛 | GitHub | 官方搜索 REST API |
+| 竞赛 | Codeforces | 官方 API |
+| 竞赛 | Devpost | 公开赛事 JSON 接口 |
+| 课程 | MIT OpenCourseWare | MIT 公开课程搜索接口 |
+| 课程 | Wikiversity | MediaWiki 公开 API |
+
+没有采用 Semantic Scholar 作为演示源：无 API key 时持续返回 429，不利于离线演示；可在后续以可选适配器补充。每个源的授权、robots 结论、频率限制、字段与失效预案见 [docs/sources/](docs/sources/) 与 `GET /api/sources`。部分源有官方/社区 API key 配置项，见 `backend/.env.example`。
+
+## 项目结构
+
+```
+邮知源/
+├── backend/
 │   ├── app/
-│   │   ├── adapters/        每个数据源一个文件：怎么拿、怎么对字段
-│   │   ├── models/          "一条资源"长什么样
-│   │   ├── scoring/         可信度打分与排序
-│   │   ├── api/             对外的接口
-│   │   └── jobs/            定时任务
-│   └── tests/               关键路径测试
-├── frontend/                网页界面
-├── deploy/                  一键启动的配置（Docker Compose 等）
+│   │   ├── adapters/        9 个数据源适配器 + 统一基类
+│   │   ├── api/             FastAPI 路由与响应模型
+│   │   ├── jobs/            APScheduler 定时采集
+│   │   ├── models/          Pydantic 资源条目 + SQLAlchemy 表
+│   │   ├── processing/      归一化、指纹、向量、去重证据
+│   │   ├── scoring/         四维评分、说明、权重配置
+│   │   ├── services/        采集入库、缓存、检索、版本族
+│   │   ├── data/snapshots/  离线演示快照（9 个 JSON）
+│   │   └── main.py          FastAPI 应用入口
+│   ├── migrations/          Alembic 迁移
+│   ├── scripts/             快照、标签、评测、源文档生成
+│   └── tests/               34 项 pytest
+├── frontend/                Next.js App Router + TypeScript + Tailwind + Recharts
+├── deploy/                  Docker Compose、Caddy 配置
+├── .vscode/                 VS Code 推荐扩展、设置、调试与任务
+├── DAILY.md                 开发与测试前后操作手册
+├── VERSION / CHANGELOG.md   版本号与更新日志
 ├── docs/
-│   ├── sources/             8 份源接入档案
-│   ├── label-set/           标注样本与说明
-│   └── reports/             调研报告、技术报告、内测报告
-└── README.md                本文件
+│   ├── sources/             9 份源接入档案
+│   ├── label-set/           200 条标注模板与银标准演示标签
+│   ├── reports/             技术报告、评测报告、失效演练、内测方案
+│   ├── releases/            每个版本的发布说明
+│   └── reference/           原项目计划说明、Linux DAILY 与立项申请书
+└── README.md
 ```
 
-> 仓库目录名用 `youzhiyuan` 或中文 `邮知源` 都行，Linux 下工具链不受影响。但 **Docker 项目名必须是 ASCII**：`docker compose` 默认拿当前目录名当项目名，目录是中文会直接报错，是 `deploy/` 这种英文名则会悄悄用 `deploy` 而不认你已有的容器。所以 `docker-compose.yml` 顶部要显式写 `name: youzhiyuan`。另外改目录名后虚拟环境要重建（venv 里写死了绝对路径）。
+## 工程实现说明
+
+- **本地默认 SQLite**：零配置即可运行；生产用 PostgreSQL（`DATABASE_URL=postgresql+psycopg://...`）。表结构由 Alembic 管理，应用启动时可选自动建表。
+- **Redis 可选**：`REDIS_URL` 未配置或不可达时自动回退进程内 TTL 缓存；缓存键形如 `fetch:v1:{source}:{query}:{limit}`，默认 24 小时。
+- **限速、缓存、重试**：每个适配器继承 `BaseAdapter`，统一实现最小请求间隔、三次指数退避重试、噪声日志；采集失败的源被隔离，不影响其他源。
+- **合规**：只使用公开接口/公开检索，不登录、不抓取付费数据库、不转存全文；适配器只取元数据与摘要。`RobotsChecker` 提供给将来任何 HTML 列表页或管理检查使用。
+- **事件埋点**：前端点击“回到原文”时写入 `events` 表；记录查询、结果 ID、位次、停留时长和匿名会话标识。未接入第三方统计。
+- **引用**：支持 GB/T 7714-2015 在线引用与 BibTeX；引用前请人工核对作者、题名、年份和链接。
+- **管理接口安全**：默认开发令牌仅供本地演示；生产环境必须设置长随机 `ADMIN_TOKEN`。
+- **前端性能**：首屏与查询结果按需请求；Recharts 仅用于详情页图表；可访问性包含语义标签、进度条 ARIA 与键盘可用控件。
+
+## 文档索引
+
+- [技术报告](docs/reports/technical-report.md)
+- [开发与测试前后操作手册](DAILY.md)
+- [更新日志](CHANGELOG.md) / [v0.8.0 版本说明](docs/releases/v0.8.0.md)
+- [评测与对比实验报告](docs/reports/evaluation-report.md)
+- [失效演练记录](docs/reports/failure-drill.md)
+- [内测方案与问卷模板](docs/reports/internal-test-plan.md)
+- [演示视频脚本](docs/reports/demo-video-script.md)
+- [VS Code 与 Docker 环境记录](docs/reports/development-environment.md)
+- [验收清单](docs/reports/acceptance-checklist.md)
+- [标注集说明](docs/label-set/README.md)
+- [开发计划手册（历史规划）](HANDBOOK.md) / [原开发计划说明](docs/reference/README.plan.md)
+
+## 说明与限制
+
+- 系统**不判断内容真伪**，只评估来源与内容形态；评分不能替代教师、导师或审稿人的专业判断。
+- 评分权重与去重阈值是工程参数，不是自然定律。当前权重来自手册初始值；已提供校准脚本，但尚未用人工样本完成最终校准。
+- 中英文查询扩展是显式短语映射表，不是大模型翻译；它只提高召回率，不代表语义理解。
+- 目前演示快照只覆盖有限查询主题；更多查询可通过实时采集或扩充快照计划获得。
+- 自动化评测报告使用了银标准标签，存在构标规则与评分维度的相关性，不能替代人工评测。
+- 前端构建与后端测试已在本地验证；Docker Desktop 已安装，容器配置已通过静态校验，但需重启 Windows 后才能启动引擎并做容器实机验证。
+
+## 许可
+
+本项目为课程/科研原型，尚未指定开源许可证。若需公开发布，请由项目组补充 `LICENSE` 文件，并遵守各数据源的许可与使用条款。数据源元数据与摘要的版权归原平台/作者所有。

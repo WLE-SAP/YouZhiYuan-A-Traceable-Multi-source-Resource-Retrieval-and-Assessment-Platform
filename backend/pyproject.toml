@@ -1,0 +1,12 @@
+[project]
+name = "youzhiyuan-backend"
+version = "0.8.0"
+description = "邮知源：可溯源的多源资源检索与评估平台（后端）"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-q"

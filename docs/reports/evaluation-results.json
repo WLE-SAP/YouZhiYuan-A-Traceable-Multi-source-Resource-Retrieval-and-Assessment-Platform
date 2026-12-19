@@ -1,0 +1,496 @@
+{
+  "labels_file": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\youzhiyuan\\docs\\label-set\\demo_silver_labels.csv",
+  "label_distribution": {
+    "2": 25,
+    "1": 145,
+    "0": 30,
+    "blank": 0
+  },
+  "labelers": [
+    "silver-heuristic"
+  ],
+  "dataset": {
+    "resources": 254,
+    "families": 244
+  },
+  "queries": [
+    {
+      "query": "information retrieval",
+      "kind": "paper",
+      "candidates": 43
+    },
+    {
+      "query": "machine learning",
+      "kind": "paper",
+      "candidates": 46
+    },
+    {
+      "query": "python",
+      "kind": "paper",
+      "candidates": 28
+    },
+    {
+      "query": "computer science",
+      "kind": "course",
+      "candidates": 24
+    },
+    {
+      "query": "python",
+      "kind": "course",
+      "candidates": 15
+    },
+    {
+      "query": "data structures",
+      "kind": "course",
+      "candidates": 21
+    },
+    {
+      "query": "algorithm contest",
+      "kind": "contest",
+      "candidates": 50
+    },
+    {
+      "query": "machine learning",
+      "kind": "contest",
+      "candidates": 21
+    },
+    {
+      "query": "hackathon",
+      "kind": "contest",
+      "candidates": 8
+    }
+  ],
+  "baseline_relevance": {
+    "average_p_at_10": 0.9778,
+    "queries": [
+      {
+        "query": "information retrieval",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 43
+      },
+      {
+        "query": "machine learning",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 46
+      },
+      {
+        "query": "python",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 28
+      },
+      {
+        "query": "computer science",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 24
+      },
+      {
+        "query": "python",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 15
+      },
+      {
+        "query": "data structures",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 21
+      },
+      {
+        "query": "algorithm contest",
+        "kind": "contest",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 50
+      },
+      {
+        "query": "machine learning",
+        "kind": "contest",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 21
+      },
+      {
+        "query": "hackathon",
+        "kind": "contest",
+        "precision_at_10": 0.8,
+        "labeled_candidates": 8
+      }
+    ],
+    "usable_queries": 9
+  },
+  "trust_only": {
+    "average_p_at_10": 0.9778,
+    "queries": [
+      {
+        "query": "information retrieval",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 43
+      },
+      {
+        "query": "machine learning",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 46
+      },
+      {
+        "query": "python",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 28
+      },
+      {
+        "query": "computer science",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 24
+      },
+      {
+        "query": "python",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 15
+      },
+      {
+        "query": "data structures",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 21
+      },
+      {
+        "query": "algorithm contest",
+        "kind": "contest",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 50
+      },
+      {
+        "query": "machine learning",
+        "kind": "contest",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 21
+      },
+      {
+        "query": "hackathon",
+        "kind": "contest",
+        "precision_at_10": 0.8,
+        "labeled_candidates": 8
+      }
+    ],
+    "usable_queries": 9
+  },
+  "hybrid": {
+    "average_p_at_10": 0.9778,
+    "queries": [
+      {
+        "query": "information retrieval",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 43
+      },
+      {
+        "query": "machine learning",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 46
+      },
+      {
+        "query": "python",
+        "kind": "paper",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 28
+      },
+      {
+        "query": "computer science",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 24
+      },
+      {
+        "query": "python",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 15
+      },
+      {
+        "query": "data structures",
+        "kind": "course",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 21
+      },
+      {
+        "query": "algorithm contest",
+        "kind": "contest",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 50
+      },
+      {
+        "query": "machine learning",
+        "kind": "contest",
+        "precision_at_10": 1.0,
+        "labeled_candidates": 21
+      },
+      {
+        "query": "hackathon",
+        "kind": "contest",
+        "precision_at_10": 0.8,
+        "labeled_candidates": 8
+      }
+    ],
+    "usable_queries": 9
+  },
+  "ablations": {
+    "authority": {
+      "average_p_at_10": 0.9778,
+      "queries": [
+        {
+          "query": "information retrieval",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 43
+        },
+        {
+          "query": "machine learning",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 46
+        },
+        {
+          "query": "python",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 28
+        },
+        {
+          "query": "computer science",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 24
+        },
+        {
+          "query": "python",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 15
+        },
+        {
+          "query": "data structures",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "algorithm contest",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 50
+        },
+        {
+          "query": "machine learning",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "hackathon",
+          "kind": "contest",
+          "precision_at_10": 0.8,
+          "labeled_candidates": 8
+        }
+      ],
+      "usable_queries": 9
+    },
+    "freshness": {
+      "average_p_at_10": 0.9778,
+      "queries": [
+        {
+          "query": "information retrieval",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 43
+        },
+        {
+          "query": "machine learning",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 46
+        },
+        {
+          "query": "python",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 28
+        },
+        {
+          "query": "computer science",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 24
+        },
+        {
+          "query": "python",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 15
+        },
+        {
+          "query": "data structures",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "algorithm contest",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 50
+        },
+        {
+          "query": "machine learning",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "hackathon",
+          "kind": "contest",
+          "precision_at_10": 0.8,
+          "labeled_candidates": 8
+        }
+      ],
+      "usable_queries": 9
+    },
+    "completeness": {
+      "average_p_at_10": 0.9667,
+      "queries": [
+        {
+          "query": "information retrieval",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 43
+        },
+        {
+          "query": "machine learning",
+          "kind": "paper",
+          "precision_at_10": 0.9,
+          "labeled_candidates": 46
+        },
+        {
+          "query": "python",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 28
+        },
+        {
+          "query": "computer science",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 24
+        },
+        {
+          "query": "python",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 15
+        },
+        {
+          "query": "data structures",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "algorithm contest",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 50
+        },
+        {
+          "query": "machine learning",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "hackathon",
+          "kind": "contest",
+          "precision_at_10": 0.8,
+          "labeled_candidates": 8
+        }
+      ],
+      "usable_queries": 9
+    },
+    "availability": {
+      "average_p_at_10": 0.9667,
+      "queries": [
+        {
+          "query": "information retrieval",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 43
+        },
+        {
+          "query": "machine learning",
+          "kind": "paper",
+          "precision_at_10": 0.9,
+          "labeled_candidates": 46
+        },
+        {
+          "query": "python",
+          "kind": "paper",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 28
+        },
+        {
+          "query": "computer science",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 24
+        },
+        {
+          "query": "python",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 15
+        },
+        {
+          "query": "data structures",
+          "kind": "course",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "algorithm contest",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 50
+        },
+        {
+          "query": "machine learning",
+          "kind": "contest",
+          "precision_at_10": 1.0,
+          "labeled_candidates": 21
+        },
+        {
+          "query": "hackathon",
+          "kind": "contest",
+          "precision_at_10": 0.8,
+          "labeled_candidates": 8
+        }
+      ],
+      "usable_queries": 9
+    }
+  },
+  "calibration": {
+    "combinations": 35,
+    "default_p_at_10": 0.9778,
+    "best_weights": {
+      "authority": 0.2,
+      "freshness": 0.2,
+      "completeness": 0.2,
+      "availability": 0.4
+    },
+    "best_p_at_10": 0.9778
+  }
+}

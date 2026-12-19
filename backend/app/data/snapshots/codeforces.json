@@ -1,0 +1,898 @@
+{
+  "source": "codeforces",
+  "queries": [
+    ""
+  ],
+  "generated_at": "2026-12-19T02:37:32.986828+00:00",
+  "count": 24,
+  "items": [
+    {
+      "source": "codeforces",
+      "source_id": "2307",
+      "title": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contest/2307",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2027-01-07",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round (Div. 2)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2027-01-07，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2307,
+        "type": "CF",
+        "phase": "BEFORE",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2306",
+      "title": "Hello 2027",
+      "url": "https://codeforces.com/contest/2306",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2027-01-05",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Hello 2027」，Codeforces 常规赛，时长约 3.0 小时，开始日期 2027-01-05，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2306,
+        "type": "CF",
+        "phase": "BEFORE",
+        "duration_seconds": 10800
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2301",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contest/2301",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-29",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Good Bye 2026」，Codeforces 常规赛，时长约 3.0 小时，开始日期 2026-12-29，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2301,
+        "type": "CF",
+        "phase": "BEFORE",
+        "duration_seconds": 10800
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2300",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contest/2300",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-26",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1144 (Div. 2)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2026-12-26，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2300,
+        "type": "CF",
+        "phase": "BEFORE",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2305",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contest/2305",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "入门",
+      "published_at": "2026-12-24",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1143 (Div. 3)」，ICPC 赛制，时长约 2.5 小时，开始日期 2026-12-24，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2305,
+        "type": "ICPC",
+        "phase": "BEFORE",
+        "duration_seconds": 9000
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2302",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "url": "https://codeforces.com/contest/2302",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "进阶",
+      "published_at": "2026-12-22",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1142 (Div. 1)」，Codeforces 常规赛，时长约 3.0 小时，开始日期 2026-12-22，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2302,
+        "type": "CF",
+        "phase": "BEFORE",
+        "duration_seconds": 10800
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2303",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "url": "https://codeforces.com/contest/2303",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-22",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1142 (Div. 2)」，Codeforces 常规赛，时长约 3.0 小时，开始日期 2026-12-22，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2303,
+        "type": "CF",
+        "phase": "BEFORE",
+        "duration_seconds": 10800
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2304",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contest/2304",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "入门",
+      "published_at": "2026-12-22",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1142 (Div. 3)」，Codeforces 常规赛，时长约 3.0 小时，开始日期 2026-12-22，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2304,
+        "type": "CF",
+        "phase": "BEFORE",
+        "duration_seconds": 10800
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2299",
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contest/2299",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-20",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)」，ICPC 赛制，时长约 5.0 小时，开始日期 2026-12-20，当前阶段 BEFORE。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2299,
+        "type": "ICPC",
+        "phase": "BEFORE",
+        "duration_seconds": 18000
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2297",
+      "title": "Codeforces Round 1141 (Div. 2)",
+      "url": "https://codeforces.com/contest/2297",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-15",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1141 (Div. 2)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2026-12-15，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2297,
+        "type": "CF",
+        "phase": "FINISHED",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2293",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contest/2293",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "入门",
+      "published_at": "2026-12-14",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Educational Codeforces Round 197 (Rated for Div. 2)」，ICPC 赛制，时长约 2.0 小时，开始日期 2026-12-14，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2293,
+        "type": "ICPC",
+        "phase": "FINISHED",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2296",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contest/2296",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-13",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)」，ICPC 赛制，时长约 5.0 小时，开始日期 2026-12-13，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2296,
+        "type": "ICPC",
+        "phase": "FINISHED",
+        "duration_seconds": 18000
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2295",
+      "title": "Codeforces Round 1140 (Div. 3)",
+      "url": "https://codeforces.com/contest/2295",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "入门",
+      "published_at": "2026-12-11",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1140 (Div. 3)」，ICPC 赛制，时长约 2.2 小时，开始日期 2026-12-11，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2295,
+        "type": "ICPC",
+        "phase": "FINISHED",
+        "duration_seconds": 8100
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2282",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contest/2282",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-08",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Kotlin Heroes: Episode 15」，ICPC 赛制，时长约 2.5 小时，开始日期 2026-12-08，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2282,
+        "type": "ICPC",
+        "phase": "FINISHED",
+        "duration_seconds": 9000
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2291",
+      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "url": "https://codeforces.com/contest/2291",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-08",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「ICPC 2026 Online Challenge 2 powered by Huawei」，IOI 赛制，时长约 336.0 小时，开始日期 2026-12-08，当前阶段 CODING。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "IOI",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2291,
+        "type": "IOI",
+        "phase": "CODING",
+        "duration_seconds": 1209600
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2294",
+      "title": "Codeforces Round 1139 (Div. 2)",
+      "url": "https://codeforces.com/contest/2294",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-05",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1139 (Div. 2)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2026-12-05，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2294,
+        "type": "CF",
+        "phase": "FINISHED",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2286",
+      "title": "Kotlin Heroes: Practice 15",
+      "url": "https://codeforces.com/contest/2286",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-12-01",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Kotlin Heroes: Practice 15」，ICPC 赛制，时长约 168.0 小时，开始日期 2026-12-01，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2286,
+        "type": "ICPC",
+        "phase": "FINISHED",
+        "duration_seconds": 604800
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2292",
+      "title": "Codeforces Round 1138 (Div. 3)",
+      "url": "https://codeforces.com/contest/2292",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "入门",
+      "published_at": "2026-11-27",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1138 (Div. 3)」，ICPC 赛制，时长约 2.2 小时，开始日期 2026-11-27，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2292,
+        "type": "ICPC",
+        "phase": "FINISHED",
+        "duration_seconds": 8100
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2289",
+      "title": "Codeforces Round 1137 (Div. 2)",
+      "url": "https://codeforces.com/contest/2289",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-11-22",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1137 (Div. 2)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2026-11-22，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2289,
+        "type": "CF",
+        "phase": "FINISHED",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2287",
+      "title": "Codeforces Round 1136 (Div. 1)",
+      "url": "https://codeforces.com/contest/2287",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "进阶",
+      "published_at": "2026-11-21",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1136 (Div. 1)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2026-11-21，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2287,
+        "type": "CF",
+        "phase": "FINISHED",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2288",
+      "title": "Codeforces Round 1136 (Div. 2)",
+      "url": "https://codeforces.com/contest/2288",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-11-21",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1136 (Div. 2)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2026-11-21，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2288,
+        "type": "CF",
+        "phase": "FINISHED",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2285",
+      "title": "Codeforces Round 1135 (Div. 2)",
+      "url": "https://codeforces.com/contest/2285",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "通用",
+      "published_at": "2026-11-15",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1135 (Div. 2)」，Codeforces 常规赛，时长约 2.0 小时，开始日期 2026-11-15，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2285,
+        "type": "CF",
+        "phase": "FINISHED",
+        "duration_seconds": 7200
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2290",
+      "title": "Codeforces Round 1134 (Div. 4)",
+      "url": "https://codeforces.com/contest/2290",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "入门",
+      "published_at": "2026-11-12",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1134 (Div. 4)」，ICPC 赛制，时长约 2.2 小时，开始日期 2026-11-12，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "ICPC",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2290,
+        "type": "ICPC",
+        "phase": "FINISHED",
+        "duration_seconds": 8100
+      },
+      "fetched_at": null
+    },
+    {
+      "source": "codeforces",
+      "source_id": "2279",
+      "title": "Codeforces Round 1133 (Div. 1)",
+      "url": "https://codeforces.com/contest/2279",
+      "kind": "contest",
+      "resource_type": "competition",
+      "difficulty": "进阶",
+      "published_at": "2026-11-07",
+      "updated_at": null,
+      "need_login": false,
+      "has_fulltext": true,
+      "summary": "Codeforces 公开赛事「Codeforces Round 1133 (Div. 1)」，Codeforces 常规赛，时长约 2.5 小时，开始日期 2026-11-07，当前阶段 FINISHED。",
+      "lang": "en",
+      "authors": [
+        "Codeforces"
+      ],
+      "venue": "Codeforces",
+      "doi": null,
+      "tags": [
+        "算法竞赛",
+        "编程竞赛",
+        "competitive programming",
+        "algorithm contest",
+        "CF",
+        "Codeforces"
+      ],
+      "citation_count": 0,
+      "stars": 0,
+      "extra": {
+        "contest_id": 2279,
+        "type": "CF",
+        "phase": "FINISHED",
+        "duration_seconds": 9000
+      },
+      "fetched_at": null
+    }
+  ]
+}

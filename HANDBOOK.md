@@ -1,5 +1,7 @@
 # 邮知源 · 分阶段操作手册
 
+> **版本提示（v0.8.0）**：本手册保留为项目早期规划与 Linux/WSL 参考。当前可运行项目、Windows/VS Code/Docker 开发与测试步骤以根目录 `README.md`、`DAILY.md` 为准；部分阶段目标已提前实现，当前进度见 `CHANGELOG.md` 与 `docs/reports/acceptance-checklist.md`。
+
 照着做就行。每一步都写了**怎么做、敲什么命令、做完看到什么**。看不到预期结果就停下来查，别往下走。
 
 - 时间：2026 年 11 月 — 2027 年 4 月，共 6 个阶段

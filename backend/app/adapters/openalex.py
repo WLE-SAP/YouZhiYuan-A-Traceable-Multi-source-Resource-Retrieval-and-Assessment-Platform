@@ -1,48 +1,116 @@
-import os
+from __future__ import annotations
 
-import httpx
+from datetime import date
+from typing import Any
 
+from app.adapters.base import BaseAdapter
 from app.models.resource import ResourceItem, ResourceKind
+from app.processing.normalize import clean_text, infer_difficulty
+
 
 BASE = "https://api.openalex.org/works"
 
-# 带邮箱可以走"礼貌池"，限流更宽松（不填也能跑，只是更容易被限）
-MAILTO = os.getenv("OPENALEX_MAILTO", "")
-# 免费申请一个 key 后填进环境变量，可以完全绕开"匿名搜索限流"
-# https://openalex.org/rest-api  →  Settings → API key
-API_KEY = os.getenv("OPENALEX_API_KEY", "")
+
+def _abstract(inverted: dict[str, list[int]] | None, limit: int = 1500) -> str:
+    if not inverted:
+        return ""
+    positions: list[tuple[int, str]] = []
+    for word, indexes in inverted.items():
+        for index in indexes:
+            positions.append((int(index), str(word)))
+    positions.sort(key=lambda pair: pair[0])
+    return clean_text(" ".join(word for _, word in positions), max_length=limit)
 
 
-def _build_params(query: str, limit: int) -> dict:
-    params = {"search": query, "per-page": limit}
-    if MAILTO:
-        params["mailto"] = MAILTO
-    if API_KEY:
-        params["api_key"] = API_KEY
-    return params
+def _date(value: Any) -> date | None:
+    if not value:
+        return None
+    try:
+        return date.fromisoformat(str(value)[:10])
+    except ValueError:
+        return None
 
 
-async def fetch(query: str, limit: int = 25) -> list[ResourceItem]:
-    async with httpx.AsyncClient(timeout=20) as client:
-        resp = await client.get(BASE, params=_build_params(query, limit))
-        resp.raise_for_status()
-        data = resp.json()
+class OpenAlexAdapter(BaseAdapter):
+    name = "openalex"
 
-    items = []
-    for w in data.get("results", []):
-        items.append(
-            ResourceItem(
-                source="openalex",
-                source_id=str(w.get("id", "")),
-                title=(w.get("title") or "").strip(),
-                url=w.get("doi") or w.get("id"),
-                kind=ResourceKind.paper,
-                published_at=w.get("publication_date"),
-                updated_at=None,
-                need_login=False,
-                has_fulltext=bool(w.get("open_access", {}).get("is_oa")),
-                summary="",
-                lang=w.get("language"),
+    async def fetch(self, query: str, limit: int = 25) -> list[ResourceItem]:
+        params: dict[str, Any] = {
+            "search": query or "open access",
+            "per-page": max(1, min(limit, 100)),
+            "mailto": self.settings.contact_email,
+        }
+        if self.settings.openalex_api_key:
+            params["api_key"] = self.settings.openalex_api_key
+        data = await self._get_json(BASE, params=params)
+        items: list[ResourceItem] = []
+        for work in data.get("results", []):
+            title = clean_text(work.get("title") or work.get("display_name"), max_length=500)
+            if not title:
+                continue
+            oa = work.get("open_access") or {}
+            primary_location = work.get("primary_location") or {}
+            source = primary_location.get("source") or {}
+            doi = (work.get("doi") or "").removeprefix("https://doi.org/").strip() or None
+            url = (
+                work.get("doi")
+                or primary_location.get("landing_page_url")
+                or work.get("id")
             )
-        )
-    return items
+            if not url:
+                continue
+            authors = [
+                clean_text((authorship.get("author") or {}).get("display_name"), max_length=120)
+                for authorship in work.get("authorships", [])[:20]
+            ]
+            authors = [author for author in authors if author]
+            tags: list[str] = []
+            for topic in work.get("topics", [])[:6]:
+                name = topic.get("display_name")
+                if name:
+                    tags.append(str(name))
+            for keyword in work.get("keywords", [])[:6]:
+                name = keyword.get("display_name") or keyword.get("keyword")
+                if name:
+                    tags.append(str(name))
+            for concept in work.get("concepts", [])[:4]:
+                name = concept.get("display_name")
+                if name:
+                    tags.append(str(name))
+            summary = _abstract(work.get("abstract_inverted_index"))
+            source_id = str(work.get("id") or doi or url).rsplit("/", 1)[-1]
+            try:
+                items.append(
+                    ResourceItem(
+                        source=self.name,
+                        source_id=source_id,
+                        title=title,
+                        url=url,
+                        kind=ResourceKind.paper,
+                        resource_type=str(work.get("type") or "paper"),
+                        difficulty=infer_difficulty(title, summary),
+                        published_at=_date(work.get("publication_date")),
+                        # OpenAlex's updated_date is a metadata-refresh time,
+                        # not the content's revision time. Using it would make
+                        # old papers look freshly updated, so keep freshness
+                        # anchored to the publication date.
+                        updated_at=None,
+                        need_login=False,
+                        has_fulltext=bool(oa.get("is_oa")),
+                        summary=summary,
+                        lang=work.get("language"),
+                        authors=authors,
+                        venue=source.get("display_name"),
+                        doi=doi,
+                        tags=list(dict.fromkeys(tags))[:12],
+                        citation_count=int(work.get("cited_by_count") or 0),
+                        extra={
+                            "open_access_status": oa.get("oa_status"),
+                            "oa_url": oa.get("oa_url"),
+                            "openalex_id": work.get("id"),
+                        },
+                    )
+                )
+            except Exception as exc:
+                self._log_failure(exc)
+        return self._dedupe(items)[:limit]

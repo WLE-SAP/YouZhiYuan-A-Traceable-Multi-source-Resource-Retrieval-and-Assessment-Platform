@@ -1,18 +1,37 @@
 # Python
-.venv/
 __pycache__/
 *.py[cod]
-.pytest_cache/
 *.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.venv-packages/
+.tmp/
+venv/
+
+# Local data
+backend/*.db
+backend/*.db-journal
+backend/*.db-shm
+backend/*.db-wal
+backend/.env
+backend/test_*.db
+backend/alembic_autogen.db
+backend/pip-*/
 
 # Node
-node_modules/
-.next/
-out/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
 *.tsbuildinfo
 
-# 环境变量与运行数据（数据库文件不进仓库）
-.env
-.env.local
+# Deployment runtime
 deploy/data/
-*.log
+deploy/.env
+.acl-reports/
+
+# Editors / OS
+.idea/
+.DS_Store
+Thumbs.db
